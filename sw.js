@@ -1,4 +1,4 @@
-const CACHE = 'podcasts-shell-5ff344d3de';
+const CACHE = 'podcasts-shell-00ae15ec5d';
 const FILES = ['./', './icon.png', './signal.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('podcasts-shell-') && x !== CACHE).map(x => caches.delete(x)))).then(() => self.clients.claim())));
