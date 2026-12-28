@@ -1,1 +1,1400 @@
-{"title": "The Drive", "author": "Chris and Matt", "updated": "", "episodes": []}
+{
+ "version": 1,
+ "title": "The Drive",
+ "author": "Chris and Matt",
+ "updated": "2026-12-28T05:57:25+00:00",
+ "episodes": [
+  {
+   "id": "drive-2026-12-28-e871e8dd",
+   "date": "2026-12-28",
+   "title": "How to be good with people",
+   "summary": "Speaking up without steamrolling, staying calm, getting people to open up, selling with a plan, and what a toy company learned from complaints.",
+   "sources": "Modern Wisdom; The Diary Of A CEO; ACQ2; How to Take Over the World; Millionaire Car Salesman; Acquired; The Art of Manliness; Live Free with Josh Howerton",
+   "file": "ep-28.mp3?d=2026-12-28&v=e871e8dd",
+   "bytes": 12107531,
+   "duration": 1730,
+   "chapters": [
+    {
+     "t": 0.4,
+     "title": "Cold open"
+    },
+    {
+     "t": 67.9,
+     "title": "Speaking up without steamrolling",
+     "src": {
+      "id": "drive-src-mw",
+      "showId": "1347973549",
+      "show": "Modern Wisdom",
+      "title": "How To Escape The Traps Of A Dopamine Hole - Newel Of Knowledge - #1194",
+      "url": "https://prfx.byspotify.com/e/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SIXMSB7039906689.mp3",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7f/73/99/7f739968-f65e-f679-d1fd-c727118c69f0/mza_17156407142775783271.jpg/600x600bb.jpg",
+      "date": "2026-12-26T06:00:00",
+      "dur": 6520,
+      "desc": "",
+      "at": 0
+     }
+    },
+    {
+     "t": 295.3,
+     "title": "Nobody has it together",
+     "src": {
+      "id": "drive-src-mw2",
+      "showId": "1347973549",
+      "show": "Modern Wisdom",
+      "title": "How To Escape The Traps Of A Dopamine Hole - Newel Of Knowledge - #1194",
+      "url": "https://prfx.byspotify.com/e/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SIXMSB7039906689.mp3",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7f/73/99/7f739968-f65e-f679-d1fd-c727118c69f0/mza_17156407142775783271.jpg/600x600bb.jpg",
+      "date": "2026-12-26T06:00:00",
+      "dur": 6520,
+      "desc": "",
+      "at": 3300
+     }
+    },
+    {
+     "t": 525.2,
+     "title": "Staying calm, and fixing it after",
+     "src": {
+      "id": "drive-src-doac",
+      "showId": "1291423644",
+      "show": "The Diary Of A CEO with Steven Bartlett",
+      "title": "Are We Raising a Generation That's Too Soft? | Dr Becky Kennedy",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01MA30AGM3HB4YPP6H7N46AS7D.mp3",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/69/af/0d/69af0ddd-1e0f-7ae3-c84b-88f18e31ad0c/mza_14445920128472365296.png/600x600bb.jpg",
+      "date": "2026-12-24T06:00:00",
+      "dur": 7484,
+      "desc": "",
+      "at": 300
+     }
+    },
+    {
+     "t": 796.3,
+     "title": "Getting people to open up",
+     "src": {
+      "id": "drive-src-acq2",
+      "showId": "1597212401",
+      "show": "ACQ2 by Acquired",
+      "title": "The Insane Productivity of Andrew Ross Sorkin",
+      "url": "https://pdst.fm/e/media.transistor.fm/27d57b05/9952119a.mp3",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e7/00/ba/e700baf3-5905-f3f3-5407-1cee00ed7323/mza_1092016977693271801.jpg/600x600bb.jpg",
+      "date": "2025-12-07T20:33:29-08:00",
+      "dur": 4457,
+      "desc": "",
+      "at": 0
+     }
+    },
+    {
+     "t": 990.4,
+     "title": "When someone comes at you",
+     "src": {
+      "id": "drive-src-httotw",
+      "showId": "1333158713",
+      "show": "How to Take Over the World",
+      "title": "Jesus Christ | The Power Tactics Behind History's Greatest Movement",
+      "url": "https://pdst.fm/e/chrt.fm/track/47G541/pscrb.fm/rss/p/mgln.ai/e/433/claritaspod.com/measure/traffic.megaphone.fm/ATHLLC6461370877.mp3",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/fc/d5/a9/fcd5a9ec-a5f3-d891-f29b-28f32849e305/mza_18078634687205454841.jpeg/600x600bb.jpg",
+      "date": "2026-12-24T22:45:00",
+      "dur": 1787,
+      "desc": "",
+      "at": 0
+     }
+    },
+    {
+     "t": 1101.9,
+     "title": "Work the number backwards",
+     "src": {
+      "id": "drive-src-mcs",
+      "showId": "1449883392",
+      "show": "Millionaire Car Salesman Podcast",
+      "title": "EP 12:21 Car Sales Manager Training: How to Forecast 100+ Cars a Month",
+      "url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/millionairecarsalesmanpodcast/EP_21_AUDIO.mp3?dest-id=957782",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/70/88/db/7088db79-9c46-1484-c9fc-8ed72e6bebdc/mza_1460617278588053351.png/600x600bb.jpg",
+      "date": "2026-12-23T21:00:00+00:00",
+      "dur": 2856,
+      "desc": "",
+      "at": 0
+     }
+    },
+    {
+     "t": 1323.3,
+     "title": "What a toy company heard",
+     "src": {
+      "id": "drive-src-acq",
+      "showId": "1050462261",
+      "show": "Acquired",
+      "title": "LEGO",
+      "url": "https://pscrb.fm/rss/p/media.transistor.fm/4ee1874c/0e5413b4.mp3",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a8/e1/de/a8e1deff-9f88-4e55-a541-b0dc793c0cdc/mza_11539673419613154037.jpg/600x600bb.jpg",
+      "date": "2026-12-06T19:09:48-08:00",
+      "dur": 14484,
+      "desc": "",
+      "at": 0
+     }
+    },
+    {
+     "t": 1511.3,
+     "title": "Reading your own colour",
+     "src": {
+      "id": "drive-src-aom",
+      "showId": "332516054",
+      "show": "The Art of Manliness",
+      "title": "Discover Your Reading Type and Build a Life-Changing Love of Books",
+      "url": "https://pscrb.fm/rss/p/mgln.ai/e/441/claritaspod.com/measure/prfx.byspotify.com/e/rss.art19.com/episodes/8329f5f8-6476-42bb-94e0-930601d3fb11.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/7c/2b/1a/7c2b1a54-a822-aafc-389b-1c9db4af258b/mza_15033168542205507721.jpeg/600x600bb.jpg",
+      "date": "2026-12-15T11:00:00",
+      "dur": 2458,
+      "desc": "",
+      "at": 0
+     }
+    },
+    {
+     "t": 1602.0,
+     "title": "Saying only what you know",
+     "src": {
+      "id": "drive-src-lf",
+      "showId": "1669321198",
+      "show": "Live Free with Josh Howerton",
+      "title": "No. 1 Archaeology Expert Investigates “The FORBIDDEN Chapter” of the Bible | Jeremiah Johnston",
+      "url": "https://traffic.megaphone.fm/HAEEH9519922983.mp3",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/03/c8/84/03c8844c-bbd6-2c29-5045-25eac434eaef/mza_16269028133219747046.jpg/600x600bb.jpg",
+      "date": "2026-12-21T11:00:00",
+      "dur": 6832,
+      "desc": "",
+      "at": 0
+     }
+    },
+    {
+     "t": 1674.2,
+     "title": "One thing to try today"
+    }
+   ],
+   "lines": [
+    {
+     "t": 0.4,
+     "who": "Chris",
+     "text": "Here's a question before anything else. The last time somebody disagreed with you, what did your body do?"
+    },
+    {
+     "t": 9.22,
+     "who": "Matt",
+     "text": "Oh, man. Straight to it. Honestly? Mine gets warm right about the collar and I start buildin' my closing argument while they're still talkin'."
+    },
+    {
+     "t": 19.15,
+     "who": "Chris",
+     "text": "While they're still talking. So you've stopped listening."
+    },
+    {
+     "t": 22.2,
+     "who": "Matt",
+     "text": "Well, yeah. I'm busy. I got a case to win."
+    },
+    {
+     "t": 25.44,
+     "who": "Chris",
+     "text": "That is more or less today's whole episode. How to be good with people, when your own nerves would rather you weren't."
+    },
+    {
+     "t": 34.74,
+     "who": "Matt",
+     "text": "This is The Drive. I'm Matt."
+    },
+    {
+     "t": 37.17,
+     "who": "Chris",
+     "text": "I'm Chris. And what we do here is go through the shows in the library, pull out the things actually worth keeping, and tell you where they came from, so you can go and hear the original."
+    },
+    {
+     "t": 47.03,
+     "who": "Matt",
+     "text": "And we got a full truck today. Speakin' up without runnin' folks over. Keepin' your cool. How a fella who interviews billionaires gets 'em to relax."
+    },
+    {
+     "t": 56.2,
+     "who": "Chris",
+     "text": "A sales floor method for working backwards from your pay. A toy company that nearly went under. And a few things on reading and on faith."
+    },
+    {
+     "t": 65.42,
+     "who": "Matt",
+     "text": "Alright. Where do we start?"
+    },
+    {
+     "t": 67.92,
+     "who": "Chris",
+     "text": "We start on Modern Wisdom. Chris Williamson and his guest from Newel of Knowledge, talking about self-esteem. And the guest opens with a chapter from an author, Amy Alkon, that turns the whole idea over."
+    },
+    {
+     "t": 81.93,
+     "who": "Matt",
+     "text": "Turns it how?"
+    },
+    {
+     "t": 83.55,
+     "who": "Chris",
+     "text": "There's an analogy. Your car's overheating. You take it to a mechanic, and his solution is that you should feel better about your car overheating."
+    },
+    {
+     "t": 91.79,
+     "who": "Matt",
+     "text": "I'd be takin' my car somewhere else, man."
+    },
+    {
+     "t": 96.66,
+     "who": "Chris",
+     "text": "Exactly. And the point is that a lot of advice about self-esteem does that. Feel better about yourself. Never mind the engine."
+    },
+    {
+     "t": 104.99,
+     "who": "Matt",
+     "text": "So what's the engine?"
+    },
+    {
+     "t": 106.28,
+     "who": "Chris",
+     "text": "Other people. The argument is that your brain is forever taking a reading of where you stand with the group. She calls it a rejecto acceptometer."
+    },
+    {
+     "t": 116.66,
+     "who": "Matt",
+     "text": "Now that's a heck of a word. So every time I walk in a room, that little needle's movin'."
+    },
+    {
+     "t": 123.79,
+     "who": "Chris",
+     "text": "Every time. And it makes sense if you go back far enough. Get thrown out of a tribe of thirty people and you're alone in the woods."
+    },
+    {
+     "t": 132.1,
+     "who": "Matt",
+     "text": "So my gut thinks a bad meeting is a saber-tooth tiger."
+    },
+    {
+     "t": 136.76,
+     "who": "Chris",
+     "text": "Something like that. Now here's the hopeful bit. If how you feel about yourself leans on how you deal with people, then you can't wish it better, but you can act it better."
+    },
+    {
+     "t": 148.05,
+     "who": "Matt",
+     "text": "See, I like that. That gives a man somethin' to do on a Tuesday."
+    },
+    {
+     "t": 151.36,
+     "who": "Chris",
+     "text": "And the something is assertiveness. They borrow from an old book, People Skills by Robert Bolton. He puts it on a line. At one end, submissive. At the other, aggressive. Assertive sits in the middle."
+    },
+    {
+     "t": 165.74,
+     "who": "Matt",
+     "text": "And submissive is what, just bein' quiet?"
+    },
+    {
+     "t": 168.65,
+     "who": "Chris",
+     "text": "It's choosing to fold. Whatever you want. Sorry I brought it up. Sorry I exist, at the far end."
+    },
+    {
+     "t": 175.08,
+     "who": "Matt",
+     "text": "And then the other end is the guy hollerin' at the drive-through."
+    },
+    {
+     "t": 178.23,
+     "who": "Chris",
+     "text": "And the trap they describe is swinging straight from one to the other. You spend years swallowing things, you read one book, and suddenly you're a nightmare."
+    },
+    {
+     "t": 188.65,
+     "who": "Matt",
+     "text": "I've met that guy. He just discovered boundaries on a Friday."
+    },
+    {
+     "t": 193.34,
+     "who": "Chris",
+     "text": "Their definition of the middle is lovely, actually. Saying what you need, and turning up the volume on yourself, without putting the other person down."
+    },
+    {
+     "t": 203.62,
+     "who": "Matt",
+     "text": "Without putting 'em down. That's the whole fence right there."
+    },
+    {
+     "t": 206.65,
+     "who": "Chris",
+     "text": "And they're honest that it feels unnatural. The comparison is learning a new language, except every sentence makes your stomach drop."
+    },
+    {
+     "t": 216.51,
+     "who": "Matt",
+     "text": "So don't expect to be fluent by Thursday."
+    },
+    {
+     "t": 219.66,
+     "who": "Chris",
+     "text": "No. The guest talks about survival rules. Little laws you wrote as a kid. If I disagree, I'll get shouted at. If I say what I want, they'll go cold."
+    },
+    {
+     "t": 229.96,
+     "who": "Matt",
+     "text": "And you're still obeyin' 'em at twenty, thirty, fifty years old."
+    },
+    {
+     "t": 234.66,
+     "who": "Chris",
+     "text": "Which is where the best question in the episode comes in. They credit it to a coach, Connor Beaton. How old do you feel when you're making this decision?"
+    },
+    {
+     "t": 245.64,
+     "who": "Matt",
+     "text": "Oh, that one's sneaky."
+    },
+    {
+     "t": 248.04,
+     "who": "Chris",
+     "text": "Try it. You need to tell someone something isn't right. How old do you feel?"
+    },
+    {
+     "t": 253.22,
+     "who": "Matt",
+     "text": "About nine. Maybe eight and a half."
+    },
+    {
+     "t": 256.39,
+     "who": "Chris",
+     "text": "Then the follow-up. What would you do if the nine-year-old didn't have to decide?"
+    },
+    {
+     "t": 262.28,
+     "who": "Matt",
+     "text": "Well now. I'd probably just say the thing. Politely. And then go eat lunch."
+    },
+    {
+     "t": 268.19,
+     "who": "Chris",
+     "text": "And their claim is that saying it is a kind thing to do. That being assertive is one of the most loving things you can do in a relationship, because people finally know where they stand."
+    },
+    {
+     "t": 278.07,
+     "who": "Matt",
+     "text": "Agreeable ain't the same as good. I'm writin' that on my hand."
+    },
+    {
+     "t": 282.63,
+     "who": "Chris",
+     "text": "Do push on it, though. Is there a time to just go along?"
+    },
+    {
+     "t": 287.32,
+     "who": "Matt",
+     "text": "Sure there is. Where we eat? I do not care. But if it's gonna sit in my stomach for a week, I oughta say somethin'."
+    },
+    {
+     "t": 295.32,
+     "who": "Chris",
+     "text": "Stay with that episode, because the back half goes somewhere I didn't expect. They get onto what they call a curse of being competent."
+    },
+    {
+     "t": 303.85,
+     "who": "Matt",
+     "text": "Now that sounds like a nice problem to have. Go on, what's cursed about it?"
+    },
+    {
+     "t": 310.76,
+     "who": "Chris",
+     "text": "If you look like you've got it together, people stop telling you things. You're in shape, you're getting on at work, you're the one giving the advice. So when a friend notices something you might be getting wrong, he thinks, who am I to say it? He must have thought of that already."
+    },
+    {
+     "t": 327.06,
+     "who": "Matt",
+     "text": "So the fella who looks the strongest gets the least help. Everybody's just assumin'."
+    },
+    {
+     "t": 331.66,
+     "who": "Chris",
+     "text": "That's it. Their word for it is a dearth. Good, honest feedback dries up. And the fix is on both sides. If you've noticed something about a friend, say it anyway."
+    },
+    {
+     "t": 344.09,
+     "who": "Matt",
+     "text": "And if you're the one that looks squared away, you go ask. \"Hey, what do you see me doin' that I don't?\" That's a scary question, man. You gotta mean it, and then you gotta not argue with the answer."
+    },
+    {
+     "t": 355.61,
+     "who": "Chris",
+     "text": "It is, and it gets better if you ask it properly. They link all this to shyness, too. The guest borrows a thought from Alain de Botton, that shy people quietly believe they're completely different from everyone else."
+    },
+    {
+     "t": 371.26,
+     "who": "Matt",
+     "text": "Like everybody else got handed a manual."
+    },
+    {
+     "t": 373.78,
+     "who": "Chris",
+     "text": "Yes. They're the only one in the room who's five seconds from falling apart, so what could they possibly have to talk about with that confident person over there?"
+    },
+    {
+     "t": 383.65,
+     "who": "Matt",
+     "text": "And that confident person's over there wonderin' if there's somethin' in their teeth."
+    },
+    {
+     "t": 387.15,
+     "who": "Chris",
+     "text": "Probably. And Williamson's friend George Mac has a way of puncturing it, which is to look at the great names. Mozart was writing to friends asking for money. Tesla got very attached to a pigeon."
+    },
+    {
+     "t": 400.97,
+     "who": "Matt",
+     "text": "Hold on. A pigeon?"
+    },
+    {
+     "t": 404.45,
+     "who": "Chris",
+     "text": "A white pigeon. Said so himself. Darwin wrote out a list of reasons for and against getting married."
+    },
+    {
+     "t": 412.56,
+     "who": "Matt",
+     "text": "A pros and cons list. Did the lady ever see it?"
+    },
+    {
+     "t": 416.82,
+     "who": "Chris",
+     "text": "One hopes not. The point being that the people we treat as having arrived were frequently a mess. So if you're waiting to feel ready before you speak to someone, you'll be waiting for ever."
+    },
+    {
+     "t": 432.44,
+     "who": "Matt",
+     "text": "I needed that one. 'Cause I do that. I'll rehearse a hello till the person's left the buildin'."
+    },
+    {
+     "t": 438.28,
+     "who": "Chris",
+     "text": "And Williamson's own answer to feeling like a fraud is repetition. He says he doesn't get nervous interviewing anyone now. Not because he had a revelation. Because he's done it so many times that the fear keeps getting proved wrong."
+    },
+    {
+     "t": 454.52,
+     "who": "Matt",
+     "text": "Reps. So talk to the cashier. Talk to the old man at the parts counter. That's your practice field."
+    },
+    {
+     "t": 460.7,
+     "who": "Chris",
+     "text": "Low stakes, lots of them. Now, the episode is called the dopamine hole, and there's a piece of it that belongs here. The guest describes flooding yourself with cheap stimulation until ordinary things feel flat."
+    },
+    {
+     "t": 476.99,
+     "who": "Matt",
+     "text": "Five hours of scrollin' and then nothin' sounds good. I know the place."
+    },
+    {
+     "t": 481.95,
+     "who": "Chris",
+     "text": "His point is that what keeps you there is relief. You feel a pang, you reach for the phone, the pang goes. And he calls it a contract with fine print. Relief now, cost later, and the cost turns up so late you don't connect the two."
+    },
+    {
+     "t": 498.88,
+     "who": "Matt",
+     "text": "And he says it's the same thing as duckin' a conversation, right? You feel that little knot, you look at your screen, knot's gone."
+    },
+    {
+     "t": 506.26,
+     "who": "Chris",
+     "text": "Same machinery. So here's a small, unglamorous one. The next time you're waiting with a stranger and your hand goes to your pocket, leave it there for a minute."
+    },
+    {
+     "t": 519.06,
+     "who": "Matt",
+     "text": "Just stand there like a person. Wild idea. Somebody might even say hi."
+    },
+    {
+     "t": 525.24,
+     "who": "Chris",
+     "text": "Which brings us to the harder half of all this. What happens when you don't stay calm. The Diary Of A CEO had Dr Becky Kennedy, a clinical psychologist, talking about raising children."
+    },
+    {
+     "t": 538.61,
+     "who": "Matt",
+     "text": "Now hold on. Parenting? I came here to get good with grown folks."
+    },
+    {
+     "t": 543.65,
+     "who": "Chris",
+     "text": "Stay with me. Half of what she says about four-year-olds is true of anyone at work at half past four."
+    },
+    {
+     "t": 550.02,
+     "who": "Matt",
+     "text": "Alright. I have worked with some four-year-olds."
+    },
+    {
+     "t": 554.17,
+     "who": "Chris",
+     "text": "Her starting idea is that children arrive with all the feelings and none of the skills. When the feeling is bigger than the skill, out comes the bad behaviour."
+    },
+    {
+     "t": 564.92,
+     "who": "Matt",
+     "text": "That's just road rage."
+    },
+    {
+     "t": 566.71,
+     "who": "Chris",
+     "text": "That is literally her example. Bad day, running late, traffic, and suddenly you're shouting at a stranger as if he arranged it."
+    },
+    {
+     "t": 575.77,
+     "who": "Matt",
+     "text": "So what's the fix, send yourself to your room?"
+    },
+    {
+     "t": 578.38,
+     "who": "Chris",
+     "text": "No. She compares it to swimming. Nobody teaches a child to swim by sending them to their room. You teach the skill. And one of the main ways people pick up calm is by being around someone who has it."
+    },
+    {
+     "t": 592.61,
+     "who": "Matt",
+     "text": "So if you're hot and I get hot..."
+    },
+    {
+     "t": 595.17,
+     "who": "Chris",
+     "text": "It doubles. If you're hot and I stay level, some of that rubs off."
+    },
+    {
+     "t": 600.34,
+     "who": "Matt",
+     "text": "That's a good one for a customer who walks in already mad about somethin' that happened at some other store."
+    },
+    {
+     "t": 605.77,
+     "who": "Chris",
+     "text": "Very much so. Second idea, and it's the one I'd keep. She separates who you are from what you did."
+    },
+    {
+     "t": 612.89,
+     "who": "Matt",
+     "text": "Say more."
+    },
+    {
+     "t": 613.98,
+     "who": "Chris",
+     "text": "Shame, she says, is when those two collapse. I did something bad, so I am bad. And if that's where you are, you can't look at what you did, because it's too threatening."
+    },
+    {
+     "t": 627.71,
+     "who": "Matt",
+     "text": "And if you can't look at it, you can't say sorry for it."
+    },
+    {
+     "t": 631.03,
+     "who": "Chris",
+     "text": "Right. You defend. You explain. You tell them they're overreacting."
+    },
+    {
+     "t": 636.49,
+     "who": "Matt",
+     "text": "I have told a few people they were overreactin'. It did not go great, not one time."
+    },
+    {
+     "t": 643.34,
+     "who": "Chris",
+     "text": "The repair is short. I did that. I'm sorry. I want to handle it differently. No speech attached."
+    },
+    {
+     "t": 652.05,
+     "who": "Matt",
+     "text": "No \"but you have to understand.\" That \"but\" just eats the whole apology."
+    },
+    {
+     "t": 657.05,
+     "who": "Chris",
+     "text": "There's a third piece I liked. When you set a limit and someone's upset, you can say you understand they're upset and still not move."
+    },
+    {
+     "t": 667.12,
+     "who": "Matt",
+     "text": "So I hear you, and the answer's still no."
+    },
+    {
+     "t": 670.47,
+     "who": "Chris",
+     "text": "And then, the hard part, stop talking. Let them be upset for a bit."
+    },
+    {
+     "t": 676.44,
+     "who": "Matt",
+     "text": "Oh, that's the part nobody can do. We keep yappin' till we've talked ourselves into a yes."
+    },
+    {
+     "t": 682.88,
+     "who": "Chris",
+     "text": "She also gets into attachment styles. The one that stuck is the loop where one person chases and the other withdraws."
+    },
+    {
+     "t": 692.19,
+     "who": "Matt",
+     "text": "\"Why aren't you textin' me back?\" And the other one crawls under a rock."
+    },
+    {
+     "t": 696.33,
+     "who": "Chris",
+     "text": "And each makes the other worse. She says these patterns are real but they aren't destiny."
+    },
+    {
+     "t": 702.97,
+     "who": "Matt",
+     "text": "Which side are you on?"
+    },
+    {
+     "t": 704.6,
+     "who": "Chris",
+     "text": "I'm a rock man."
+    },
+    {
+     "t": 705.94,
+     "who": "Matt",
+     "text": "I knew it. I'm a chaser. I'll text you three times about a sandwich."
+    },
+    {
+     "t": 711.21,
+     "who": "Chris",
+     "text": "Before we leave her, there's one more that changed how I'd handle a difficult colleague. She says we've muddled up being curious about why someone did something with excusing it."
+    },
+    {
+     "t": 723.39,
+     "who": "Matt",
+     "text": "Well, they do feel kinda the same. You ask a fella why he blew up, sounds like you're fixin' to let him off."
+    },
+    {
+     "t": 729.81,
+     "who": "Chris",
+     "text": "Her answer is a glass of water. If a guest kept spilling it, and said, I wonder why I keep doing that, you wouldn't say, oh, so spilling is fine now."
+    },
+    {
+     "t": 739.52,
+     "who": "Matt",
+     "text": "No, you'd figure he's tryin' to quit spillin'."
+    },
+    {
+     "t": 743.04,
+     "who": "Chris",
+     "text": "Exactly. You can't change what you won't look at. And the other thing she says is that punishment comes after the behaviour, when the more useful place to step in is before it."
+    },
+    {
+     "t": 754.95,
+     "who": "Matt",
+     "text": "So if Mondays make your buddy mean, you don't wait for Monday to get mad. You buy him a coffee on the way in."
+    },
+    {
+     "t": 761.79,
+     "who": "Chris",
+     "text": "That's generous of you. There's also a lovely exchange about fear. Steven Bartlett mentions a former spy who told him that coercion only works once, because nobody trusts you after."
+    },
+    {
+     "t": 774.21,
+     "who": "Matt",
+     "text": "And that goes for bosses, daddies, and salesmen. You can scare somebody into a yes one time."
+    },
+    {
+     "t": 780.98,
+     "who": "Chris",
+     "text": "And she adds that it's very hard to have any influence on someone you're not connected to. Which doesn't mean saying yes to everything."
+    },
+    {
+     "t": 789.86,
+     "who": "Matt",
+     "text": "Connection first, then the ask. I've had it done to me backwards, and I did not sign."
+    },
+    {
+     "t": 796.35,
+     "who": "Chris",
+     "text": "Next one's from the archive. A year or so back, ACQ2, the sister show to Acquired, sat down with Andrew Ross Sorkin. New York Times, DealBook, mornings on CNBC, a couple of big books."
+    },
+    {
+     "t": 811.48,
+     "who": "Matt",
+     "text": "That's a man with no free weekends."
+    },
+    {
+     "t": 814.04,
+     "who": "Chris",
+     "text": "None. And the hosts wanted to know how he does it. What I wanted was how he gets people to talk."
+    },
+    {
+     "t": 822.86,
+     "who": "Matt",
+     "text": "So what's he do?"
+    },
+    {
+     "t": 823.95,
+     "who": "Chris",
+     "text": "First, he prepares. He puts it at somewhere around fifteen to thirty hours for a single interview."
+    },
+    {
+     "t": 831.18,
+     "who": "Matt",
+     "text": "Hours? For one sit-down?"
+    },
+    {
+     "t": 833.83,
+     "who": "Chris",
+     "text": "One. He keeps notes on his phone about people all year. A quote, an article, a little thing. And he talks to people who know them, to understand what's really driving them."
+    },
+    {
+     "t": 845.82,
+     "who": "Matt",
+     "text": "See, that ain't just for big shots. You jot down that somebody's daughter plays softball, next time you ask about softball, and they about fall over."
+    },
+    {
+     "t": 853.83,
+     "who": "Chris",
+     "text": "Second. He says what he loves is finding out why people think what they think, even when you disagree with them."
+    },
+    {
+     "t": 861.13,
+     "who": "Matt",
+     "text": "Why, not what. That's a better question at a dinner table, too. Instead of \"you actually believe that?\" it's \"how'd you land there?\""
+    },
+    {
+     "t": 869.31,
+     "who": "Chris",
+     "text": "And third, my favourite. He says the most important part of an interview is often the two minutes before it."
+    },
+    {
+     "t": 877.23,
+     "who": "Matt",
+     "text": "Before it?"
+    },
+    {
+     "t": 878.23,
+     "who": "Chris",
+     "text": "While the ad break's on and the guest is sat there, a bit nervous. Getting them settled matters more, almost, than what he asks once the camera's on."
+    },
+    {
+     "t": 887.26,
+     "who": "Matt",
+     "text": "Huh. So the handshake and the dumb little chat about parkin' is doin' real work."
+    },
+    {
+     "t": 893.14,
+     "who": "Chris",
+     "text": "Meet them where they are before it starts. Those are roughly his words."
+    },
+    {
+     "t": 898.35,
+     "who": "Matt",
+     "text": "I like that he don't hand over the questions but he does tell 'em the themes."
+    },
+    {
+     "t": 902.48,
+     "who": "Chris",
+     "text": "So they've had a think and they aren't ambushed. And there's a nice bit about how he got started. At fifteen he was selling ads for his own high school magazine."
+    },
+    {
+     "t": 912.09,
+     "who": "Matt",
+     "text": "His mama drivin' him into the city to do it."
+    },
+    {
+     "t": 914.73,
+     "who": "Chris",
+     "text": "It eventually folded, partly on costs. They were sending things by overnight courier to look professional."
+    },
+    {
+     "t": 921.22,
+     "who": "Matt",
+     "text": "Lord. We've all paid extra to look like we know what we're doin'."
+    },
+    {
+     "t": 926.0,
+     "who": "Chris",
+     "text": "But he'd learned how to talk to people in that world. He kept phoning a columnist he admired until the man took him to lunch."
+    },
+    {
+     "t": 933.96,
+     "who": "Matt",
+     "text": "And then he stuck around makin' copies till somebody gave him a story. Ask, then be useful. That's about the whole recipe."
+    },
+    {
+     "t": 942.14,
+     "who": "Chris",
+     "text": "One more from him. He describes what he's trying to do with his morning newsletter, which is to leave the reader armed and dangerous before their nine o'clock meeting."
+    },
+    {
+     "t": 952.82,
+     "who": "Matt",
+     "text": "Armed and dangerous. I like that. That's what we're goin' for right here."
+    },
+    {
+     "t": 959.6,
+     "who": "Chris",
+     "text": "And you can borrow it for conversation. Before you see someone who matters, take two minutes. What do they care about? What did they tell you last time? What's one thing you'd honestly like to know?"
+    },
+    {
+     "t": 972.62,
+     "who": "Matt",
+     "text": "That's your fifteen hours of prep, shrunk down to the parkin' lot."
+    },
+    {
+     "t": 976.81,
+     "who": "Chris",
+     "text": "And then hold it loosely. He tells them the themes, not a script. If they wander somewhere better, follow them."
+    },
+    {
+     "t": 984.93,
+     "who": "Matt",
+     "text": "'Cause nothin' kills a talk like watchin' a fella wait to get to question number three."
+    },
+    {
+     "t": 990.42,
+     "who": "Chris",
+     "text": "Now, How to Take Over the World. Ben Wilson's Christmas episode, and it needs a label on it before we start."
+    },
+    {
+     "t": 998.0,
+     "who": "Matt",
+     "text": "Go ahead and stick it on."
+    },
+    {
+     "t": 1000.65,
+     "who": "Chris",
+     "text": "It's about a book by Jay Haley that looks at Jesus purely as the leader of a movement, in terms of power. Haley isn't a believer. That's his lens, and it isn't how scripture or the church describes him."
+    },
+    {
+     "t": 1015.94,
+     "who": "Matt",
+     "text": "And plenty of folks listenin' would say he misses the main thing. Fair to say."
+    },
+    {
+     "t": 1020.29,
+     "who": "Chris",
+     "text": "Very fair. But there's an observation in it about conversation. Haley defines power as being able to shape what another person does. You can order them. You can also provoke it by how you respond."
+    },
+    {
+     "t": 1034.1,
+     "who": "Matt",
+     "text": "And the response he's talkin' about?"
+    },
+    {
+     "t": 1036.68,
+     "who": "Chris",
+     "text": "One is turning the other cheek, which he reads as a move that makes the next blow hard to throw. That's Haley's reading. Another is what Jesus does with his critics. He so often answers a question with a question."
+    },
+    {
+     "t": 1051.44,
+     "who": "Matt",
+     "text": "Instead of gettin' all defensive."
+    },
+    {
+     "t": 1053.43,
+     "who": "Chris",
+     "text": "And Wilson gives the counter-example from Acts. Someone mocks the disciples as drunk, and Peter's opening reply is, roughly, we're not drunk, it's only nine in the morning."
+    },
+    {
+     "t": 1066.2,
+     "who": "Matt",
+     "text": "That is exactly what I'd have said. And it's weak."
+    },
+    {
+     "t": 1071.82,
+     "who": "Chris",
+     "text": "Because now you're arguing on their ground. So here's the everyday version, and this part's ours, not the book's. Someone says, you people are all the same. What do you do?"
+    },
+    {
+     "t": 1084.33,
+     "who": "Matt",
+     "text": "Old me says, \"No we ain't.\""
+    },
+    {
+     "t": 1086.57,
+     "who": "Chris",
+     "text": "And better?"
+    },
+    {
+     "t": 1087.78,
+     "who": "Matt",
+     "text": "\"Sounds like somebody did you wrong. What happened?\""
+    },
+    {
+     "t": 1091.25,
+     "who": "Chris",
+     "text": "A question, a real one. Not a trap."
+    },
+    {
+     "t": 1094.69,
+     "who": "Matt",
+     "text": "Yeah, now, that matters. If you ask it like a gotcha, you're just hittin' back with better manners."
+    },
+    {
+     "t": 1101.92,
+     "who": "Chris",
+     "text": "Right. Sales. Millionaire Car Salesman, with Sean V Bradley and L A Williams. This one's aimed at managers, but it works for anyone who gets paid on results."
+    },
+    {
+     "t": 1114.0,
+     "who": "Matt",
+     "text": "Which is more folks than you'd think."
+    },
+    {
+     "t": 1116.28,
+     "who": "Chris",
+     "text": "Bradley's rule is to start with the money. Don't start with how many you want to sell. Start with how much you need and want to make."
+    },
+    {
+     "t": 1124.57,
+     "who": "Matt",
+     "text": "Then what?"
+    },
+    {
+     "t": 1125.74,
+     "who": "Chris",
+     "text": "Read your pay plan. Properly. His worked example is a manager on three percent of gross. A hundred cars at twenty-five hundred dollars each is two hundred and fifty thousand. Three percent is seventy-five hundred."
+    },
+    {
+     "t": 1141.78,
+     "who": "Matt",
+     "text": "So if seventy-five hundred is the floor, a hundred cars is the floor."
+    },
+    {
+     "t": 1146.19,
+     "who": "Chris",
+     "text": "His example, his numbers. Yours will differ. And then comes the question he says most people can't answer."
+    },
+    {
+     "t": 1153.56,
+     "who": "Matt",
+     "text": "Where they comin' from."
+    },
+    {
+     "t": 1155.37,
+     "who": "Chris",
+     "text": "Where are they coming from. And he lists eight places. Walk-ins. Be-backs, people who came in and didn't buy that visit. Internet leads. Phone calls."
+    },
+    {
+     "t": 1166.85,
+     "who": "Matt",
+     "text": "Past customers, includin' the ones whose salesman up and left. Folks in the service drive. Prospectin'. And referrals."
+    },
+    {
+     "t": 1175.25,
+     "who": "Chris",
+     "text": "His claim is that the average salesperson really only works two or three of the eight."
+    },
+    {
+     "t": 1181.22,
+     "who": "Matt",
+     "text": "Which means there's five doors just sittin' there."
+    },
+    {
+     "t": 1184.78,
+     "who": "Chris",
+     "text": "And it isn't only cars. Any job with customers has people who came once and left, people who came before, and people who know someone."
+    },
+    {
+     "t": 1194.87,
+     "who": "Matt",
+     "text": "And the be-back is just a fella you were nice enough to that he'll walk in twice."
+    },
+    {
+     "t": 1199.71,
+     "who": "Chris",
+     "text": "The other thing I took was their honesty about emotion. The line was, roughly, don't let your emotions run you. Choose which one you use to get the result."
+    },
+    {
+     "t": 1211.59,
+     "who": "Matt",
+     "text": "And if you want a real answer out of somebody, you gotta ask a real specific question."
+    },
+    {
+     "t": 1217.22,
+     "who": "Chris",
+     "text": "Not \"how's it going\". More like, which part of the call do you dread?"
+    },
+    {
+     "t": 1221.96,
+     "who": "Matt",
+     "text": "Oh, that'll get an answer. Mine's the part where it rings."
+    },
+    {
+     "t": 1225.95,
+     "who": "Chris",
+     "text": "They also push one-on-one coaching over the big meeting, because not everyone has the same weak spot. So work out yours. Strengths, weaknesses, opportunities, threats."
+    },
+    {
+     "t": 1238.97,
+     "who": "Matt",
+     "text": "Just be honest about the weakness one. \"I care too much\" is not a weakness, buddy."
+    },
+    {
+     "t": 1244.04,
+     "who": "Chris",
+     "text": "No. \"I talk when I should wait\" is a weakness."
+    },
+    {
+     "t": 1249.16,
+     "who": "Matt",
+     "text": "Why are you lookin' at me."
+    },
+    {
+     "t": 1250.84,
+     "who": "Chris",
+     "text": "Since you brought it up, there's a line in that episode about averages. Bradley says the typical dealership sells around a hundred cars a month with about ten salespeople."
+    },
+    {
+     "t": 1261.78,
+     "who": "Matt",
+     "text": "So ten apiece, and everybody figures ten is fine 'cause ten is normal."
+    },
+    {
+     "t": 1267.07,
+     "who": "Chris",
+     "text": "And he quotes a late friend of his, Jim Ziegler, who said that average just means leader of the people who aren't very good."
+    },
+    {
+     "t": 1275.8,
+     "who": "Matt",
+     "text": "Ouch. Get the man an ice pack."
+    },
+    {
+     "t": 1279.89,
+     "who": "Chris",
+     "text": "He says it's meant to provoke, and it does. But the useful bit underneath is that the normal number tells you what people settle for. It doesn't tell you what's possible."
+    },
+    {
+     "t": 1290.85,
+     "who": "Matt",
+     "text": "He brings up that Cody Carter fella, too."
+    },
+    {
+     "t": 1293.57,
+     "who": "Chris",
+     "text": "As his proof that planning matters. They say Carter sold one thousand seven hundred and ninety-nine vehicles in a single year, and that you don't get there by turning up and seeing what happens."
+    },
+    {
+     "t": 1306.0,
+     "who": "Matt",
+     "text": "Now I ain't gonna sell eighteen hundred of anything. But \"what's my plan for today\" beats \"let's see who walks in.\""
+    },
+    {
+     "t": 1313.04,
+     "who": "Chris",
+     "text": "And then ask it smaller. Which three people am I calling before lunch?"
+    },
+    {
+     "t": 1318.25,
+     "who": "Matt",
+     "text": "Three names on a sticky note. That's a plan a regular human can do."
+    },
+    {
+     "t": 1323.3,
+     "who": "Chris",
+     "text": "Acquired did LEGO, and it's about four hours long, so this is one slice."
+    },
+    {
+     "t": 1329.37,
+     "who": "Matt",
+     "text": "Four hours on little plastic bricks. And I would listen to every minute."
+    },
+    {
+     "t": 1333.59,
+     "who": "Chris",
+     "text": "It starts with a carpenter, Ole Kirk, in Billund, out in rural Denmark. His sons accidentally burn the workshop down in nineteen twenty-four."
+    },
+    {
+     "t": 1344.95,
+     "who": "Matt",
+     "text": "Kids. See Dr Becky."
+    },
+    {
+     "t": 1347.95,
+     "who": "Chris",
+     "text": "Then the Depression arrives and people can't afford furniture, so he starts making small wooden toys to get through Christmas."
+    },
+    {
+     "t": 1355.96,
+     "who": "Matt",
+     "text": "And the company motto?"
+    },
+    {
+     "t": 1357.45,
+     "who": "Chris",
+     "text": "Only the best is good enough. Though Ben Gilbert says a closer translation is something like, even the best isn't good enough."
+    },
+    {
+     "t": 1366.0,
+     "who": "Matt",
+     "text": "That's a tough man to hand your homework to."
+    },
+    {
+     "t": 1368.15,
+     "who": "Chris",
+     "text": "Jump to the plastic brick. Sales are climbing, but the early bricks are hollow. They don't grip. And customers start saying, I moved my little town and it all fell over."
+    },
+    {
+     "t": 1378.9,
+     "who": "Matt",
+     "text": "I want to build bigger and I can't."
+    },
+    {
+     "t": 1381.84,
+     "who": "Chris",
+     "text": "And the founder's son takes that seriously. They go and fix the underside of the brick, so it clutches. The hosts note a brick made today still fits one from nineteen fifty-eight."
+    },
+    {
+     "t": 1393.95,
+     "who": "Matt",
+     "text": "So the thing everybody knows 'em for came out of listenin' to a complaint."
+    },
+    {
+     "t": 1398.25,
+     "who": "Chris",
+     "text": "Then decades later they nearly lose it. They'd spread into all sorts of things. A man called Jørgen Vig Knudstorp dug through the books and found ten years of investment had returned less than nothing."
+    },
+    {
+     "t": 1411.96,
+     "who": "Matt",
+     "text": "Less than nothin'. That takes effort."
+    },
+    {
+     "t": 1415.31,
+     "who": "Chris",
+     "text": "In two thousand three they lost about a hundred and sixty million dollars, carrying a great deal of debt. And the way back ran through the brick and the system, the thing they were actually good at."
+    },
+    {
+     "t": 1427.45,
+     "who": "Matt",
+     "text": "So two lessons. Hear the complaint. And don't get so fancy you forget what you're for."
+    },
+    {
+     "t": 1433.21,
+     "who": "Chris",
+     "text": "There's a third, which is that someone had to walk into a room with bad news and say it plainly."
+    },
+    {
+     "t": 1440.53,
+     "who": "Matt",
+     "text": "Assertive. Not rude. Look at that, it all ties up."
+    },
+    {
+     "t": 1444.83,
+     "who": "Chris",
+     "text": "There's an idea Ben Gilbert opens with that's worth a minute. He says LEGO doesn't really make a product. It makes a system that other things can be built on."
+    },
+    {
+     "t": 1455.1,
+     "who": "Matt",
+     "text": "Every piece fits every other piece. That castle from your cousin's closet still snaps onto the spaceship."
+    },
+    {
+     "t": 1462.78,
+     "who": "Chris",
+     "text": "And that's why it compounds. Each new brick makes the old ones more useful. The hosts also point out it's still owned by the founder's family, and that they make their own bricks, though it isn't the cheapest way."
+    },
+    {
+     "t": 1476.2,
+     "who": "Matt",
+     "text": "Not the cheapest, but maybe the best. That's Ole Kirk and his beechwood all over again."
+    },
+    {
+     "t": 1483.21,
+     "who": "Chris",
+     "text": "I'd put it to you that skills with people work the same way. Listening makes your questions better. Better questions make people open up. People opening up teaches you something for the next one."
+    },
+    {
+     "t": 1496.33,
+     "who": "Matt",
+     "text": "Look at you, stackin' bricks. So don't go learnin' twelve tricks that don't connect."
+    },
+    {
+     "t": 1502.32,
+     "who": "Chris",
+     "text": "Learn a few that snap together. Listen, ask, repeat it back, follow up."
+    },
+    {
+     "t": 1508.65,
+     "who": "Matt",
+     "text": "And don't step on 'em barefoot."
+    },
+    {
+     "t": 1511.31,
+     "who": "Chris",
+     "text": "A short one from The Art of Manliness. Brett McKay with Stephen Reese, who wrote a book called Read Your Color."
+    },
+    {
+     "t": 1519.21,
+     "who": "Matt",
+     "text": "What color's your readin'?"
+    },
+    {
+     "t": 1520.7,
+     "who": "Chris",
+     "text": "That's the idea. He sorts books by the kind of experience they give you. And his advice if you're starting, or restarting, is to stay in the colour you enjoy."
+    },
+    {
+     "t": 1532.63,
+     "who": "Matt",
+     "text": "No War and Peace on day one."
+    },
+    {
+     "t": 1534.98,
+     "who": "Chris",
+     "text": "His point is that you stack good experiences until your brain learns that reading is fun. Then you branch out. He has a plan in the book, a hundred and twenty days, eight books."
+    },
+    {
+     "t": 1548.11,
+     "who": "Matt",
+     "text": "And if you like a fast thriller, read the fast thriller. Nobody's gradin' you."
+    },
+    {
+     "t": 1553.01,
+     "who": "Chris",
+     "text": "Why is this on a show about people, though? Make the case."
+    },
+    {
+     "t": 1557.66,
+     "who": "Matt",
+     "text": "Well, easy. A fella who reads has got somethin' to ask you about besides the weather."
+    },
+    {
+     "t": 1563.16,
+     "who": "Chris",
+     "text": "I'll allow it."
+    },
+    {
+     "t": 1564.27,
+     "who": "Matt",
+     "text": "You're welcome."
+    },
+    {
+     "t": 1566.28,
+     "who": "Chris",
+     "text": "One more point from them. Reese was, by his own account, a former book hater. He made the New Year's resolution, bought the serious books, including a big Russian novel because he thought clever people read it."
+    },
+    {
+     "t": 1579.78,
+     "who": "Matt",
+     "text": "And how'd that go for him?"
+    },
+    {
+     "t": 1582.07,
+     "who": "Chris",
+     "text": "By February the books were decoration on the coffee table. What turned it was his argument that a reading habit is more about desire than discipline."
+    },
+    {
+     "t": 1593.48,
+     "who": "Matt",
+     "text": "Well now, that's handy, 'cause it's about to be New Year's. Pick the one you want to open, not the one you want to be seen holdin'."
+    },
+    {
+     "t": 1602.04,
+     "who": "Chris",
+     "text": "Last one. Live Free, with Josh Howerton of Lakepointe Church, and his guest Jeremiah Johnston, talking about biblical archaeology."
+    },
+    {
+     "t": 1611.29,
+     "who": "Matt",
+     "text": "They brought the goods, too. Actual artifacts and facsimiles on the table."
+    },
+    {
+     "t": 1615.73,
+     "who": "Chris",
+     "text": "A big part is the Dead Sea Scrolls, which they call possibly the most significant biblical find of all time. Johnston puts it at around nine hundred documents, a couple of hundred of them biblical texts."
+    },
+    {
+     "t": 1628.32,
+     "who": "Matt",
+     "text": "And they make a strong case about what it means for trustin' scripture. That's worth hearin' from them directly."
+    },
+    {
+     "t": 1634.25,
+     "who": "Chris",
+     "text": "It is. The moment I kept, though, was about Noah's Ark. There's been a lot of excitement about a site, and Johnston, a believer, says flatly that it isn't it."
+    },
+    {
+     "t": 1645.36,
+     "who": "Matt",
+     "text": "He didn't take the easy win."
+    },
+    {
+     "t": 1647.18,
+     "who": "Chris",
+     "text": "He says it's a natural formation, the claims haven't been through peer review, excavate properly, and he'd happily be proved wrong, though he doesn't expect to be."
+    },
+    {
+     "t": 1657.2,
+     "who": "Matt",
+     "text": "Now that's a fella I'd trust on the next thing he tells me."
+    },
+    {
+     "t": 1660.67,
+     "who": "Chris",
+     "text": "That's the lesson for any conversation. Or any sale. If you won't oversell the thing that helps your side, people believe you about the rest."
+    },
+    {
+     "t": 1670.17,
+     "who": "Matt",
+     "text": "\"I don't know, lemme find out.\" Cheapest trust there is."
+    },
+    {
+     "t": 1674.23,
+     "who": "Chris",
+     "text": "So, pulling it together. Notice the needle. When you're about to fold or about to snap, ask how old you feel."
+    },
+    {
+     "t": 1682.47,
+     "who": "Matt",
+     "text": "Stay level, and when you don't, fix it short. I did that, I'm sorry, no \"but.\""
+    },
+    {
+     "t": 1690.47,
+     "who": "Chris",
+     "text": "Get people settled before you get to business, and ask why they think what they think."
+    },
+    {
+     "t": 1696.19,
+     "who": "Matt",
+     "text": "When somebody comes at you, ask a real question before you defend yourself."
+    },
+    {
+     "t": 1701.03,
+     "who": "Chris",
+     "text": "Work your number backwards, and know where it's coming from."
+    },
+    {
+     "t": 1704.59,
+     "who": "Matt",
+     "text": "Listen to the complaint. And don't claim more than you know."
+    },
+    {
+     "t": 1708.82,
+     "who": "Chris",
+     "text": "If that's too many, here's one. In your next conversation, ask one follow-up question before you say anything about yourself."
+    },
+    {
+     "t": 1716.76,
+     "who": "Matt",
+     "text": "Just one. \"What happened then?\" You'd be amazed."
+    },
+    {
+     "t": 1720.61,
+     "who": "Chris",
+     "text": "And if you want the long version of any of it, it's linked right under the chapter."
+    },
+    {
+     "t": 1724.59,
+     "who": "Matt",
+     "text": "Alright. That's The Drive. Go be good to somebody."
+    },
+    {
+     "t": 1728.44,
+     "who": "Chris",
+     "text": "See you tomorrow."
+    }
+   ]
+  }
+ ],
+ "description": "Chris and Matt are fictional hosts with synthetic voices, not affiliated with or endorsed by any real person."
+}

@@ -1,2 +1,7 @@
-<?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>The Drive</title><link>https://joshspettet.github.io/podcasts/</link><description>Chris and Matt discuss useful ideas from podcasts. Chris and Matt are fictional hosts with synthetic voices, not affiliated with or endorsed by any real person.</description><language>en-us</language></channel></rss>
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel><title>The Drive</title><link>https://joshspettet.github.io/podcasts/</link><language>en-us</language>
+<description>Chris and Matt on the best ideas from the shows in the library. Chris and Matt are fictional hosts with synthetic voices, not affiliated with or endorsed by any real person.</description><itunes:block>Yes</itunes:block>
+<item><title>How to be good with people</title><description>Speaking up without steamrolling, staying calm, getting people to open up, selling with a plan, and what a toy company learned from complaints.</description><guid isPermaLink="false">drive-2026-12-28-e871e8dd</guid>
+<pubDate>Mon, 28 Dec 2026 11:00:00 +0000</pubDate>
+<enclosure url="https://joshspettet.github.io/podcasts/show2/ep-28.mp3?d=2026-12-28&amp;v=e871e8dd" length="12107531" type="audio/mpeg"/><itunes:duration>1730</itunes:duration></item>
+</channel></rss>
