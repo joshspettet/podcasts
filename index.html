@@ -15,7 +15,7 @@
 <link rel="icon" type="image/png" href="icon.png">
 <link rel="alternate" type="application/rss+xml" title="The Morning Signal" href="show/feed.xml">
 <link rel="alternate" type="application/rss+xml" title="The Drive" href="show2/feed.xml">
-<style>:root { --bg: #0b0c0e; --ink: #eceef0; --muted: #8b9097; --faint: #4a4f56; --line: rgba(255,255,255,.10); --panel: rgba(23,24,27,.94); --accent: #f26a2e; --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, "Roboto Mono", monospace; --nav: calc(58px + env(safe-area-inset-bottom)); color-scheme: dark; }
+<style>:root { --bg: #0b0c0e; --ink: #eceef0; --muted: #8b9097; --faint: #4a4f56; --line: rgba(255,255,255,.10); --panel: rgba(23,24,27,.94); --accent: #f26a2e; --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, "Roboto Mono", monospace; --tab-row: 49px; --nav: calc(var(--tab-row) + env(safe-area-inset-bottom)); color-scheme: dark; }
 * { box-sizing: border-box; min-width: 0; }
 html, body, #root { height: 100%; overflow: hidden; overscroll-behavior: none; }
 html { background: var(--bg); -webkit-text-size-adjust: 100%; }
@@ -27,7 +27,7 @@ p, h1, h2, h3 { margin: 0; }
 .app { position: fixed; inset: 0; display: flex; flex-direction: column; }
 .app > .warn { margin: calc(8px + env(safe-area-inset-top)) auto 0; width: calc(100% - 32px); max-width: 568px; flex: none; }
 .screen { flex: 1; min-height: 0; width: 100%; max-width: 600px; margin: 0 auto; overflow: auto; overflow-x: hidden; overscroll-behavior: contain; padding: calc(10px + env(safe-area-inset-top)) calc(16px + env(safe-area-inset-right)) calc(var(--nav) + 24px) calc(16px + env(safe-area-inset-left)); }
-.app.has-player .screen { padding-bottom: calc(var(--nav) + 90px); }
+.app.has-player .screen { padding-bottom: calc(var(--nav) + 80px); }
 .app::before { content: ""; position: fixed; left: 0; right: 0; top: 0; height: env(safe-area-inset-top); background: var(--bg); z-index: 5; }
 .topo { position: fixed; inset: 0; z-index: -1; pointer-events: none; background-image: radial-gradient(rgba(255,255,255,.07) 1px, transparent 1.3px), repeating-radial-gradient(ellipse 420px 300px at 88% 6%, transparent 0 25px, rgba(255,255,255,.055) 26px, transparent 27px); background-size: 18px 18px, 100% 100%; }
 .screen { animation: fade .23s ease-out; }
@@ -123,8 +123,8 @@ small { color: var(--muted); display: block; }
 .moment b { font-weight: 500; } .moment span { color: var(--accent); font-family: var(--mono); font-size: 11px; } .moment em { color: var(--muted); font-size: 12px; margin-top: 3px; }
 .dock { position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; }
 nav { display: grid; grid-template-columns: repeat(4, 1fr); height: var(--nav); padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); background: #101114; border-top: 1px solid var(--line); }
-nav button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: var(--muted); }
-nav span { font-size: 10px; }
+nav button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; color: var(--muted); }
+nav span { font-size: 10px; line-height: 13px; }
 nav .on { color: var(--accent); }
 .mini { position: relative; display: flex; align-items: center; gap: 6px; max-width: 580px; margin: 0 auto 6px; width: calc(100% - 16px - env(safe-area-inset-left) - env(safe-area-inset-right)); padding: 8px 8px 9px; border: 1px solid var(--line); border-radius: 14px; background: #1b1d21; box-shadow: 0 10px 30px -10px #000; overflow: hidden; animation: rise .3s ease-out; }
 .mini > i { position: absolute; left: 0; bottom: 0; height: 2px; background: var(--accent); }
