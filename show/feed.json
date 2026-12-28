@@ -2,8 +2,370 @@
  "version": 1,
  "title": "The Morning Signal",
  "author": "Chris and Matt",
- "updated": "2026-12-28T02:31:10+00:00",
+ "updated": "2026-12-28T09:08:54+00:00",
  "episodes": [
+  {
+   "id": "ms-2026-12-28-e5671df0",
+   "date": "2026-12-28",
+   "title": "You've got a second chance (use the small version)",
+   "summary": "A year-end trick from Marcus Aurelius, what Jesus and Seneca had in common, why a hot bath counts as a ritual, and the five-minute habits that actually stick.",
+   "sources": "Daily Stoic; Art of Manliness; Lyrics of Livin'; Newel of Knowledge",
+   "file": "ep-28.mp3?d=2026-12-28&v=e5671df0",
+   "bytes": 4890443,
+   "duration": 699,
+   "chapters": [
+    {
+     "t": 0.4,
+     "title": "Cold open"
+    },
+    {
+     "t": 72.7,
+     "title": "A second chance"
+    },
+    {
+     "t": 155.4,
+     "title": "Two teachers, one message"
+    },
+    {
+     "t": 300.2,
+     "title": "The Homeric bath"
+    },
+    {
+     "t": 431.9,
+     "title": "Five minutes"
+    },
+    {
+     "t": 557.2,
+     "title": "Count what you'd miss"
+    },
+    {
+     "t": 630.1,
+     "title": "One small thing before you go"
+    }
+   ],
+   "lines": [
+    {
+     "t": 0.4,
+     "who": "Chris",
+     "text": "Bit grim for a Monday, this, but stick with me. Imagine you've died."
+    },
+    {
+     "t": 5.9,
+     "who": "Matt",
+     "text": "Well, good mornin' to you too. I haven't even finished my coffee."
+    },
+    {
+     "t": 10.45,
+     "who": "Chris",
+     "text": "That's the exercise. Marcus Aurelius. Your life's over. What did you leave undone? What would you say? What do you wish you'd started, or stopped?"
+    },
+    {
+     "t": 20.19,
+     "who": "Matt",
+     "text": "Huh. Okay... that lands different four days out from a new year. 'Cause the stuff that pops up ain't ever \"I wish I'd answered more emails.\" It's a person, or it's some thing you kept sayin' you'd get around to."
+    },
+    {
+     "t": 35.68,
+     "who": "Chris",
+     "text": "And then the good part. You haven't died. So you've been handed a second chance. Take what's left and live it properly. And I like that it isn't a punishment. He isn't saying you wasted it. He's saying the rest is still yours."
+    },
+    {
+     "t": 53.12,
+     "who": "Matt",
+     "text": "Now see, that I like. This is The Morning Signal, I'm Matt."
+    },
+    {
+     "t": 57.31,
+     "who": "Chris",
+     "text": "And I'm Chris. Today, two teachers who had a surprising amount in common, why an ancient Greek warrior would tell you to run a bath, and a handful of habits so small you've got no excuse."
+    },
+    {
+     "t": 69.72,
+     "who": "Matt",
+     "text": "Oh, I'll find one. Go on."
+    },
+    {
+     "t": 72.68,
+     "who": "Chris",
+     "text": "So Daily Stoic put it around that old Lennon and Yoko Christmas song. \"And what have you done? Another year over.\""
+    },
+    {
+     "t": 80.35,
+     "who": "Matt",
+     "text": "Man, that line's been ambushin' people in grocery stores for decades. You're just buyin' onions and suddenly you're reviewin' your whole life. Cryin' a little by the produce."
+    },
+    {
+     "t": 90.49,
+     "who": "Chris",
+     "text": "The point they make is that the song haunts you and then lets you off. \"A new one just begun.\" The first half is what you didn't do. The second half is that you get another go. Which is quite a generous thing for a calendar to do, when you think about it. Nobody checks your record before letting you into January."
+    },
+    {
+     "t": 111.42,
+     "who": "Matt",
+     "text": "Can I be honest, though? \"Think about your regrets\" can go real sideways. A fella could spend all week just kickin' himself."
+    },
+    {
+     "t": 119.18,
+     "who": "Chris",
+     "text": "Yes, if you stop halfway. The regret's only there to be information. You find the one thing you'd be gutted to have left undone, and you do something about it this week. Not in March. So say it's a phone call you've been putting off. Ring them today. Yes, on a Monday. People answer on Mondays."
+    },
+    {
+     "t": 141.51,
+     "who": "Matt",
+     "text": "Alright, alright. And in fairness, that email was also sellin' their New Year challenge."
+    },
+    {
+     "t": 147.66,
+     "who": "Chris",
+     "text": "It was, twenty-one days of it, starting on the first. You don't need to sign up to anything to borrow the question."
+    },
+    {
+     "t": 155.37,
+     "who": "Matt",
+     "text": "Now this one I didn't see comin'. Christmas mornin', Daily Stoic puts Jesus and Seneca side by side."
+    },
+    {
+     "t": 162.74,
+     "who": "Chris",
+     "text": "Born around the same time, possibly the same year, according to a lot of sources. Same Roman world. And what gets me is how often they land on the same advice."
+    },
+    {
+     "t": 175.72,
+     "who": "Matt",
+     "text": "And they rhyme. You got Jesus sayin' if someone strikes you on the cheek, turn the other one."
+    },
+    {
+     "t": 182.04,
+     "who": "Chris",
+     "text": "And Seneca saying it's a petty, sorry sort of person who bites back when he's bitten."
+    },
+    {
+     "t": 188.93,
+     "who": "Matt",
+     "text": "See, \"bites back\" is the one that gets me. 'Cause I don't hit anybody. But I will compose a text. Long ones. Bullet points. I've had footnotes."
+    },
+    {
+     "t": 200.39,
+     "who": "Chris",
+     "text": "Footnotes. Then there's kindness. Seneca says wherever there's a human being, there's an opportunity for a kindness. That's a lovely way to walk into a shop."
+    },
+    {
+     "t": 211.86,
+     "who": "Matt",
+     "text": "Or a shift. Every single customer is one. Even the fella who's mad about somethin' you didn't do."
+    },
+    {
+     "t": 218.14,
+     "who": "Chris",
+     "text": "Especially him. You don't have to win him over, you just have to not add to it. Then worry. Jesus says don't worry about tomorrow, today's got enough trouble of its own. Seneca says root out two things, fear of what's coming and replaying what's already hurt."
+    },
+    {
+     "t": 239.39,
+     "who": "Matt",
+     "text": "One's done and one ain't here yet. So what're you sweatin'?"
+    },
+    {
+     "t": 243.66,
+     "who": "Chris",
+     "text": "Exactly that. And the last one's my favourite. Seneca again, about money. \"I own my wealth, your wealth owns you.\" His test is, if it all melted away, would you still be you? If losing the thing would leave you not knowing who you are, it's got you."
+    },
+    {
+     "t": 263.76,
+     "who": "Matt",
+     "text": "And it don't have to be money. Could be a truck. Could be your phone. Could be what some group chat thinks of you. Seneca's not sayin' go live in a barrel. He had plenty. He's sayin' hold it loose."
+    },
+    {
+     "t": 275.77,
+     "who": "Chris",
+     "text": "And there was one more pairing. Jesus on looking at the speck in your brother's eye and missing the plank in your own. Seneca, much less politely, you're looking at other people's pimples while you're covered in sores. But put the two together and it's the same instruction. Sort yourself out first. You'll be gentler with everyone else once you've had a proper look."
+    },
+    {
+     "t": 300.17,
+     "who": "Matt",
+     "text": "Okay. Bath time. And I mean that literally."
+    },
+    {
+     "t": 303.82,
+     "who": "Chris",
+     "text": "Art of Manliness brought back a piece on baths in Homer. And I'll admit I rolled my eyes, and then it got me. It's by Brett and Kate McKay, and they say the bath keeps turning up once you start looking for it."
+    },
+    {
+     "t": 317.72,
+     "who": "Matt",
+     "text": "Same! 'Cause in them old stories, the warriors come back from the fight and the first thing they do is wash. Gets the grime off, but it's also how you stop bein' the guy on the battlefield."
+    },
+    {
+     "t": 329.67,
+     "who": "Chris",
+     "text": "It's a doorway. Out there you're armoured up, in here you're yourself. When Odysseus finally gets home in disguise, his old nurse is washing his feet and spots a scar, and that's how she knows him."
+    },
+    {
+     "t": 344.2,
+     "who": "Matt",
+     "text": "And there's a hospitality side. Stranger shows up, you feed him, give him a drink, run him a bath, and only then do you get to ask his name. Which is a fine rule. Nobody interrogates you on an empty stomach. Imagine turning up somewhere now and hearing, \"Lovely to meet you, don't say anything, there's a towel.\" Best dinner party I ever went to."
+    },
+    {
+     "t": 365.69,
+     "who": "Chris",
+     "text": "In fairness, it doesn't always go well. In one telling, Agamemnon's wife kills him in his."
+    },
+    {
+     "t": 373.62,
+     "who": "Matt",
+     "text": "So, lock the door. But for real, the idea underneath is good. Most of us never change gears. We drag the whole workday through the front door and hand it to whoever's standin' there."
+    },
+    {
+     "t": 386.14,
+     "who": "Chris",
+     "text": "And the person standing there didn't do anything. So their suggestion is a hot bath when you get in, Epsom salts if you fancy, fifteen minutes. Or Friday night, to close off the week. And they're clear it's meant to sit alongside sleep and exercise, not replace them. It's one tool for coming down."
+    },
+    {
+     "t": 404.89,
+     "who": "Matt",
+     "text": "And if you ain't a bath guy?"
+    },
+    {
+     "t": 406.73,
+     "who": "Chris",
+     "text": "Then steal the structure. A shower, a change of clothes, a walk round the block. The thing that says, that part's finished."
+    },
+    {
+     "t": 415.96,
+     "who": "Matt",
+     "text": "I like changin' clothes. It's cheap and it works. Work shirt off, I'm a civilian again. My boots come off at the door and that's the whistle blowin'."
+    },
+    {
+     "t": 425.23,
+     "who": "Chris",
+     "text": "The mistake is thinking you'll just feel finished. You won't. You have to mark it."
+    },
+    {
+     "t": 431.88,
+     "who": "Matt",
+     "text": "Alright, let's talk small stuff. Art of Manliness did their year in review, and among their most popular pieces were some real unglamorous ones. The chore one's great. Fella blows out his garage every Saturday and cleans out the family car. Five or ten minutes apiece."
+    },
+    {
+     "t": 447.8,
+     "who": "Chris",
+     "text": "And the logic is what makes it. Twice a year, it's a whole afternoon and you hate it. Every week, there's never enough mess to hate. He used to leave the garage for a couple of goes a year, and it was a big grim job every time. Now the leaves never get a chance to settle in. That works for anything that piles up. Dishes, messages, laundry."
+    },
+    {
+     "t": 470.53,
+     "who": "Matt",
+     "text": "And you can say \"hop in\" to somebody without sweepin' a week of wrappers off the seat first. That's dignity, Chris."
+    },
+    {
+     "t": 477.96,
+     "who": "Chris",
+     "text": "How's your passenger seat?"
+    },
+    {
+     "t": 480.06,
+     "who": "Matt",
+     "text": "We're not here to talk about my passenger seat."
+    },
+    {
+     "t": 483.66,
+     "who": "Chris",
+     "text": "Noted. Then the walking one. There's an author, Manoush Zomorodi, who wrote about what sitting does to you. And it's that odd thing where you've done nothing all day and you're completely wiped out. So there was a small lab study, only eleven people, where five minutes of easy walking every half hour helped with blood sugar and blood pressure. The author tried it herself across full working days and said she could concentrate better and had more energy. Eleven's not many, which is why the bigger one's interesting. Over eleven thousand people started a two-week version. They reported less tiredness and better moods, and the researchers reckoned once an hour was the sweet spot between doing you good and actually doing it."
+    },
+    {
+     "t": 527.27,
+     "who": "Matt",
+     "text": "And it don't have to be a hike. About two miles an hour in that lab. That's walkin' to the fridge with ambition."
+    },
+    {
+     "t": 533.95,
+     "who": "Chris",
+     "text": "And if you're already on your feet or in a car a lot for work, same idea in reverse. Notice what your body's been stuck doing, and give it five minutes of something else. The old line they quote is solvitur ambulando. It's solved by walking. Sometimes the thing you're stuck on comes loose halfway down the street."
+    },
+    {
+     "t": 557.15,
+     "who": "Matt",
+     "text": "There was one more I wanted to sneak in. They linked an older piece for the season, the George Bailey technique. Like the fella in It's a Wonderful Life."
+    },
+    {
+     "t": 565.7,
+     "who": "Chris",
+     "text": "This is the one for people who've tried a gratitude journal and felt absolutely nothing."
+    },
+    {
+     "t": 572.28,
+     "who": "Matt",
+     "text": "That's me. I wrote \"coffee\" three days runnin' and quit."
+    },
+    {
+     "t": 576.95,
+     "who": "Chris",
+     "text": "The idea is you stop listing what you've got and imagine it never turned up. The friend you never met. The job you didn't get. Trace what goes with it. The reasoning is that once you've explained a good thing to yourself a hundred times, it stops surprising you. Picturing it gone brings the surprise back."
+    },
+    {
+     "t": 600.06,
+     "who": "Matt",
+     "text": "Oh, that's different. 'Cause if I never sit next to one guy in one class, half my friends disappear. And then you start seein' the chain of it. No that guy, no that job, no that Saturday."
+    },
+    {
+     "t": 613.4,
+     "who": "Chris",
+     "text": "And suddenly he's not furniture any more. You've had him so long you stopped seeing him. It also pairs with where we started. Marcus takes your life away to show you what's undone. George takes one good thing away to show you what's already there."
+    },
+    {
+     "t": 630.14,
+     "who": "Matt",
+     "text": "Quick tip of the hat. Matthew McConaughey's Christmas note, with his brother Rooster's line, \"if everything we did was right, we'd never know what was wrong.\" I still ain't over it."
+    },
+    {
+     "t": 641.79,
+     "who": "Chris",
+     "text": "It's the kindest way to do a year-end review. You got things wrong. Good. Now you know which ones. No high horse required."
+    },
+    {
+     "t": 651.35,
+     "who": "Matt",
+     "text": "And Lew over at Newel of Knowledge sent a big merry Christmas, said he can't wait to keep spiralling upwards in the new year, and he's got some things comin'."
+    },
+    {
+     "t": 660.76,
+     "who": "Chris",
+     "text": "Spiralling upwards. I'll take that over a resolution. So, today. One, find the thing you'd hate to leave undone, and move it an inch."
+    },
+    {
+     "t": 672.68,
+     "who": "Matt",
+     "text": "Two, next time you wanna bite back, don't. Or at least don't hit send."
+    },
+    {
+     "t": 678.84,
+     "who": "Chris",
+     "text": "Three, mark the end of your day. Bath, shower, clean shirt."
+    },
+    {
+     "t": 684.38,
+     "who": "Matt",
+     "text": "Four, five minutes. Walk it, or clean out the car."
+    },
+    {
+     "t": 688.72,
+     "who": "Chris",
+     "text": "You're cleaning the car, aren't you?"
+    },
+    {
+     "t": 691.12,
+     "who": "Matt",
+     "text": "I'm cleanin' the car."
+    },
+    {
+     "t": 693.07,
+     "who": "Chris",
+     "text": "There it is. Second chance. Have a good Monday."
+    },
+    {
+     "t": 696.52,
+     "who": "Matt",
+     "text": "Go live it properly, y'all."
+    }
+   ]
+  },
   {
    "id": "ms-2026-12-27-d2f3d6c3",
    "date": "2026-12-27",
@@ -337,5 +699,6 @@
     }
    ]
   }
- ]
+ ],
+ "description": "Chris and Matt are fictional hosts with synthetic voices, not affiliated with or endorsed by any real person."
 }

@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel><title>The Morning Signal</title><link>https://joshspettet.github.io/podcasts/</link><language>en-us</language>
-<description>Chris and Matt are fictional hosts with synthetic voices, not affiliated with or endorsed by any real person. Chris and Matt on the best ideas from the morning reading.</description><itunes:block>Yes</itunes:block>
+<description>Chris and Matt on the best ideas from the morning reading. Chris and Matt are fictional hosts with synthetic voices, not affiliated with or endorsed by any real person.</description><itunes:block>Yes</itunes:block>
+<item><title>You've got a second chance (use the small version)</title><description>A year-end trick from Marcus Aurelius, what Jesus and Seneca had in common, why a hot bath counts as a ritual, and the five-minute habits that actually stick.</description><guid isPermaLink="false">ms-2026-12-28-e5671df0</guid>
+<pubDate>Mon, 28 Dec 2026 11:00:00 +0000</pubDate>
+<enclosure url="https://joshspettet.github.io/podcasts/show/ep-28.mp3?d=2026-12-28&amp;v=e5671df0" length="4890443" type="audio/mpeg"/><itunes:duration>699</itunes:duration></item>
 <item><title>Choose the hard way (on purpose)</title><description>Why resolutions die, three questions that fix a selfish year in review, the president who studied one man, and why the first take beats the tenth.</description><guid isPermaLink="false">ms-2026-12-27-d2f3d6c3</guid>
 <pubDate>Sun, 27 Dec 2026 11:00:00 +0000</pubDate>
 <enclosure url="https://joshspettet.github.io/podcasts/show/ep-27.mp3?d=2026-12-27&amp;v=d2f3d6c3" length="4572233" type="audio/mpeg"/><itunes:duration>653</itunes:duration></item>
