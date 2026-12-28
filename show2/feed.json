@@ -2,8 +2,1600 @@
  "version": 1,
  "title": "The Drive",
  "author": "Chris and Matt",
- "updated": "2026-12-28T05:57:25+00:00",
+ "updated": "2026-12-28T06:37:27+00:00",
  "episodes": [
+  {
+   "id": "drive-2026-12-28-c2af969d",
+   "date": "2026-12-28",
+   "title": "Say it short, say it calm",
+   "summary": "Sounding sure without sounding rude, quieting the critic in your head, staying steady under pressure, the want behind the goal, and how Home Depot taught its customers.",
+   "sources": "The Jefferson Fisher Podcast; The Diary Of A CEO; Acquired; ACQ2",
+   "file": "ep-28b.mp3?d=2026-12-28&v=c2af969d",
+   "bytes": 11519026,
+   "duration": 1645,
+   "chapters": [
+    {
+     "t": 0.4,
+     "title": "Cold open"
+    },
+    {
+     "t": 66.4,
+     "title": "Sure without rude",
+     "src": {
+      "id": "drive-src-jf",
+      "showId": "1754592060",
+      "show": "The Jefferson Fisher Podcast",
+      "title": "The Communication Advice That Resonated Most With You in 2026",
+      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/CIVILITYMEDIALLC9494261400.mp3",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0c/65/c8/0c65c825-7d21-3a13-665c-79ed8a52daf6/mza_5851506895133185612.jpeg/600x600bb.jpg",
+      "date": "2026-12-25T12:00:00",
+      "dur": 4045,
+      "desc": "",
+      "at": 0,
+      "guid": "2397320e-ff67-11f1-9987-2763801b7b01"
+     }
+    },
+    {
+     "t": 274.8,
+     "title": "The critic in your head",
+     "src": {
+      "id": "drive-src-jf",
+      "showId": "1754592060",
+      "show": "The Jefferson Fisher Podcast",
+      "title": "The Communication Advice That Resonated Most With You in 2026",
+      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/CIVILITYMEDIALLC9494261400.mp3",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0c/65/c8/0c65c825-7d21-3a13-665c-79ed8a52daf6/mza_5851506895133185612.jpeg/600x600bb.jpg",
+      "date": "2026-12-25T12:00:00",
+      "dur": 4045,
+      "desc": "",
+      "at": 0,
+      "guid": "2397320e-ff67-11f1-9987-2763801b7b01"
+     }
+    },
+    {
+     "t": 453.6,
+     "title": "Pressure proof",
+     "src": {
+      "id": "drive-src-jf",
+      "showId": "1754592060",
+      "show": "The Jefferson Fisher Podcast",
+      "title": "The Communication Advice That Resonated Most With You in 2026",
+      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/traffic.megaphone.fm/CIVILITYMEDIALLC9494261400.mp3",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/0c/65/c8/0c65c825-7d21-3a13-665c-79ed8a52daf6/mza_5851506895133185612.jpeg/600x600bb.jpg",
+      "date": "2026-12-25T12:00:00",
+      "dur": 4045,
+      "desc": "",
+      "at": 0,
+      "guid": "2397320e-ff67-11f1-9987-2763801b7b01"
+     }
+    },
+    {
+     "t": 627.8,
+     "title": "The want behind the goal",
+     "src": {
+      "id": "drive-src-coach",
+      "showId": "1291423644",
+      "show": "The Diary Of A CEO with Steven Bartlett",
+      "title": "Coach To The World's Best CEOs: Your Brain Makes You Quit Your Goals, Here's The Fix! | Joe Hudson",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01M7TPJNK8WSX7Z4ZKN9BT99MR.mp3",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/69/af/0d/69af0ddd-1e0f-7ae3-c84b-88f18e31ad0c/mza_14445920128472365296.png/600x600bb.jpg",
+      "date": "2026-12-17T06:00:00",
+      "dur": 7423,
+      "desc": "",
+      "at": 300,
+      "guid": "flightcast:01M7TPJNK8WSX7Z4ZKN9BT99MR"
+     }
+    },
+    {
+     "t": 836.2,
+     "title": "Four things to bring into a room",
+     "src": {
+      "id": "drive-src-coach2",
+      "showId": "1291423644",
+      "show": "The Diary Of A CEO with Steven Bartlett",
+      "title": "Coach To The World's Best CEOs: Your Brain Makes You Quit Your Goals, Here's The Fix! | Joe Hudson",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01M7TPJNK8WSX7Z4ZKN9BT99MR.mp3",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/69/af/0d/69af0ddd-1e0f-7ae3-c84b-88f18e31ad0c/mza_14445920128472365296.png/600x600bb.jpg",
+      "date": "2026-12-17T06:00:00",
+      "dur": 7423,
+      "desc": "",
+      "at": 1800,
+      "guid": "flightcast:01M7TPJNK8WSX7Z4ZKN9BT99MR"
+     }
+    },
+    {
+     "t": 1019.7,
+     "title": "Teach the customer",
+     "src": {
+      "id": "drive-src-hd",
+      "showId": "1050462261",
+      "show": "Acquired",
+      "title": "The Home Depot",
+      "url": "https://pscrb.fm/rss/p/media.transistor.fm/8ecb4ed4/568b6b7a.mp3",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a8/e1/de/a8e1deff-9f88-4e55-a541-b0dc793c0cdc/mza_11539673419613154037.jpg/600x600bb.jpg",
+      "date": "2026-09-13T20:35:03-07:00",
+      "dur": 12902,
+      "desc": "",
+      "at": 900,
+      "guid": "68b66323-6e74-4c90-8157-ef3f1ed0d042"
+     }
+    },
+    {
+     "t": 1195.9,
+     "title": "Treat them like a guest",
+     "src": {
+      "id": "drive-src-sorkin",
+      "showId": "1597212401",
+      "show": "ACQ2 by Acquired",
+      "title": "The Insane Productivity of Andrew Ross Sorkin",
+      "url": "https://pdst.fm/e/media.transistor.fm/27d57b05/9952119a.mp3",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e7/00/ba/e700baf3-5905-f3f3-5407-1cee00ed7323/mza_1092016977693271801.jpg/600x600bb.jpg",
+      "date": "2025-12-07T20:33:29-08:00",
+      "dur": 4457,
+      "desc": "",
+      "at": 1200,
+      "guid": "7f3f7da9-894a-44b5-9e2c-59272598de58"
+     }
+    },
+    {
+     "t": 1297.4,
+     "title": "Playing the long game",
+     "src": {
+      "id": "drive-src-doac",
+      "showId": "1291423644",
+      "show": "The Diary Of A CEO with Steven Bartlett",
+      "title": "Are We Raising a Generation That's Too Soft? | Dr Becky Kennedy",
+      "url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01MA30AGM3HB4YPP6H7N46AS7D.mp3",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/69/af/0d/69af0ddd-1e0f-7ae3-c84b-88f18e31ad0c/mza_14445920128472365296.png/600x600bb.jpg",
+      "date": "2026-12-24T06:00:00",
+      "dur": 7484,
+      "desc": "",
+      "at": 1200,
+      "guid": "flightcast:01MA30AGM3HB4YPP6H7N46AS7D"
+     }
+    },
+    {
+     "t": 1424.7,
+     "title": "Practice run"
+    },
+    {
+     "t": 1598.0,
+     "title": "One thing to try today"
+    }
+   ],
+   "lines": [
+    {
+     "t": 0.4,
+     "who": "Chris",
+     "text": "Quick test before we start. Do you know what time it is?"
+    },
+    {
+     "t": 4.38,
+     "who": "Matt",
+     "text": "Sure. It's about... hang on, let me look. Alright, it's early. I had my coffee, I let the dog out in my imagination..."
+    },
+    {
+     "t": 12.95,
+     "who": "Chris",
+     "text": "Stop. I asked whether you know what time it is."
+    },
+    {
+     "t": 15.95,
+     "who": "Matt",
+     "text": "Well, yeah."
+    },
+    {
+     "t": 17.83,
+     "who": "Chris",
+     "text": "That was the whole answer. Yes. You've just given me a short film."
+    },
+    {
+     "t": 22.02,
+     "who": "Matt",
+     "text": "Oh, you set me up."
+    },
+    {
+     "t": 24.32,
+     "who": "Chris",
+     "text": "I borrowed it. It's from a trial lawyer, and he's going to teach you to shut up in a moment, very kindly."
+    },
+    {
+     "t": 30.63,
+     "who": "Matt",
+     "text": "This is The Drive. I'm Matt."
+    },
+    {
+     "t": 32.74,
+     "who": "Chris",
+     "text": "I'm Chris. Second helping today, so we've gone back through the library for the things we didn't get to, and added a new show to it."
+    },
+    {
+     "t": 41.66,
+     "who": "Matt",
+     "text": "Who's the new fella?"
+    },
+    {
+     "t": 43.26,
+     "who": "Chris",
+     "text": "Jefferson Fisher. A lawyer who does a podcast about how to talk to people, which is rather our whole line of work."
+    },
+    {
+     "t": 50.81,
+     "who": "Matt",
+     "text": "Then we got him, we got a coach who talks to big shots, a couple of guys who got fired and built an orange empire, and a man on how to treat a guest."
+    },
+    {
+     "t": 60.99,
+     "who": "Chris",
+     "text": "Let's start with sounding sure of yourself."
+    },
+    {
+     "t": 64.67,
+     "who": "Matt",
+     "text": "Lead the way."
+    },
+    {
+     "t": 66.41,
+     "who": "Chris",
+     "text": "Fisher's end of year episode pulls together the moments his listeners liked most. And the question he says he gets more than almost any is, how do I sound assertive without sounding rude?"
+    },
+    {
+     "t": 78.37,
+     "who": "Matt",
+     "text": "That's the one, ain't it. Folks think it's either doormat or bulldozer."
+    },
+    {
+     "t": 83.32,
+     "who": "Chris",
+     "text": "He draws it the same way. Aggression says, I don't respect you. Passive says, I don't respect myself. Assertive says I can do both at once."
+    },
+    {
+     "t": 94.67,
+     "who": "Matt",
+     "text": "Well, that's clean. So how's it sound?"
+    },
+    {
+     "t": 97.72,
+     "who": "Chris",
+     "text": "His first answer is tone, and he reckons tone is nearly all of it. In particular, where your voice goes at the end of a sentence."
+    },
+    {
+     "t": 106.69,
+     "who": "Matt",
+     "text": "Up or down."
+    },
+    {
+     "t": 108.32,
+     "who": "Chris",
+     "text": "Up sounds like you're asking permission. \"I think we should go with this one?\" Down sounds finished. \"I think we should go with this one.\""
+    },
+    {
+     "t": 116.86,
+     "who": "Matt",
+     "text": "Huh. I hear it. First one, I'm hopin' you'll rescue me."
+    },
+    {
+     "t": 121.68,
+     "who": "Chris",
+     "text": "He's clear you don't need a deep voice. A high voice can still land downward. Fewer question marks, more full stops."
+    },
+    {
+     "t": 132.06,
+     "who": "Matt",
+     "text": "Now what about the words?"
+    },
+    {
+     "t": 133.88,
+     "who": "Chris",
+     "text": "Second thing. Say where you're going, at the start. His phrase is along the lines of, I need to tell you something."
+    },
+    {
+     "t": 141.37,
+     "who": "Matt",
+     "text": "\"I need.\" That's got some weight on it. Ain't \"so I was kinda maybe wonderin' if possibly.\""
+    },
+    {
+     "t": 149.23,
+     "who": "Chris",
+     "text": "He performs that one, and it's painful. By the end you don't know what the person wants, and neither do they."
+    },
+    {
+     "t": 157.17,
+     "who": "Matt",
+     "text": "I've left entire voicemails like that."
+    },
+    {
+     "t": 159.59,
+     "who": "Chris",
+     "text": "Third, and it's the one I'd frame on the wall. Assertiveness is subtraction."
+    },
+    {
+     "t": 165.79,
+     "who": "Matt",
+     "text": "Say that again."
+    },
+    {
+     "t": 167.06,
+     "who": "Chris",
+     "text": "It isn't adding force. It's taking things away. The extra apology. The long explanation. The defence nobody asked for."
+    },
+    {
+     "t": 177.4,
+     "who": "Matt",
+     "text": "So the strong version is the shorter version."
+    },
+    {
+     "t": 180.57,
+     "who": "Chris",
+     "text": "He compares it to over-seasoning food. Swearing, sarcasm, the little digs. Do enough of it and people only taste the seasoning, never the meal."
+    },
+    {
+     "t": 191.69,
+     "who": "Matt",
+     "text": "And he's got one about drinks, too."
+    },
+    {
+     "t": 193.62,
+     "who": "Chris",
+     "text": "He does. Every filler word is a piece of ice in the glass. Basically, literally, just, really. Serve your words neat."
+    },
+    {
+     "t": 205.32,
+     "who": "Matt",
+     "text": "\"I just basically really wanted to check in.\" That's a whole bucket of ice."
+    },
+    {
+     "t": 212.65,
+     "who": "Chris",
+     "text": "Try it on a text. Write what you'd send, then delete the first sentence and every \"just\"."
+    },
+    {
+     "t": 219.83,
+     "who": "Matt",
+     "text": "And if it sounds too blunt?"
+    },
+    {
+     "t": 221.48,
+     "who": "Chris",
+     "text": "Then add one warm thing. Don't add four nervous ones."
+    },
+    {
+     "t": 226.87,
+     "who": "Matt",
+     "text": "See, there's the difference. Warm is for them. Nervous is for me."
+    },
+    {
+     "t": 231.93,
+     "who": "Chris",
+     "text": "That's very good. Now here's where I'd push back. Some people hear \"be direct\" and take it as licence."
+    },
+    {
+     "t": 240.9,
+     "who": "Matt",
+     "text": "Yeah, I know that guy too. \"I'm just bein' honest.\" Buddy, you're bein' loud."
+    },
+    {
+     "t": 246.52,
+     "who": "Chris",
+     "text": "His own definition answers it. If the sentence says I don't respect you, it isn't assertive. It's the other thing with a better name."
+    },
+    {
+     "t": 255.5,
+     "who": "Matt",
+     "text": "And with a voice that goes down, you don't gotta get loud. The period does the work."
+    },
+    {
+     "t": 261.48,
+     "who": "Chris",
+     "text": "One practice for today, then. Your greeting. Say your name as a statement, not as a question."
+    },
+    {
+     "t": 268.75,
+     "who": "Matt",
+     "text": "\"I'm Matt?\" No. I'm Matt. Look at me. Changed man."
+    },
+    {
+     "t": 274.82,
+     "who": "Chris",
+     "text": "Same episode, different moment. A guest who did a doctorate on self-doubt. They interviewed about two hundred people about the voice in their heads."
+    },
+    {
+     "t": 284.53,
+     "who": "Matt",
+     "text": "Two hundred folks' worth of inner naggin'. I wouldn't sleep for a month."
+    },
+    {
+     "t": 288.91,
+     "who": "Chris",
+     "text": "The first finding is a comfort. Nearly everybody has it. The guest puts it around ninety-five per cent."
+    },
+    {
+     "t": 296.92,
+     "who": "Matt",
+     "text": "And the other five are lyin'."
+    },
+    {
+     "t": 299.66,
+     "who": "Chris",
+     "text": "What separates people who get stuck isn't whether they hear it. It's whether they can step back from it. It's there, but it isn't a verdict."
+    },
+    {
+     "t": 310.61,
+     "who": "Matt",
+     "text": "So you hear it, you say noted, and you go on and do the thing."
+    },
+    {
+     "t": 316.0,
+     "who": "Chris",
+     "text": "That's the gist. And the voice comes in types. The first is the classic judge. Whatever you chose was wrong. Should have done the other one."
+    },
+    {
+     "t": 326.17,
+     "who": "Matt",
+     "text": "I know him. He shows up at bedtime."
+    },
+    {
+     "t": 328.95,
+     "who": "Chris",
+     "text": "The second is the misguided protector. It's trying to keep you safe, so it blows up everything that could go wrong."
+    },
+    {
+     "t": 337.29,
+     "who": "Matt",
+     "text": "\"Don't go introduce yourself, what if they don't like you.\""
+    },
+    {
+     "t": 340.1,
+     "who": "Chris",
+     "text": "And it wins when you don't move. The guest says you're safe, but you're stuck."
+    },
+    {
+     "t": 347.31,
+     "who": "Matt",
+     "text": "That one stings. Who's next?"
+    },
+    {
+     "t": 350.67,
+     "who": "Chris",
+     "text": "The ringmaster. Cracking the whip. You haven't done enough, you don't deserve a rest, and when you hit the goal it just points at the next one."
+    },
+    {
+     "t": 359.67,
+     "who": "Matt",
+     "text": "That's your hard chargers. Sell ten, voice says where's the other five."
+    },
+    {
+     "t": 364.26,
+     "who": "Chris",
+     "text": "The fourth is the neglector. Everybody else matters more, so you give up what you want to keep the peace."
+    },
+    {
+     "t": 371.58,
+     "who": "Matt",
+     "text": "That's the people pleaser we talked about. I'm only alright if you're alright."
+    },
+    {
+     "t": 377.24,
+     "who": "Chris",
+     "text": "Yes. And there's a fifth they left out of the book, because few people will own up to it. The victimizer. Why me, everyone has it easier."
+    },
+    {
+     "t": 387.98,
+     "who": "Matt",
+     "text": "And I bet complainin' don't help."
+    },
+    {
+     "t": 390.63,
+     "who": "Chris",
+     "text": "The claim is that complaining makes you relive the thing, and you start spotting more of it."
+    },
+    {
+     "t": 396.17,
+     "who": "Matt",
+     "text": "So every time I tell the story of the guy who cut me off, I get cut off again."
+    },
+    {
+     "t": 401.15,
+     "who": "Chris",
+     "text": "Fisher does a funny thing with all this. He gives his voices names. His critic is Greg."
+    },
+    {
+     "t": 408.44,
+     "who": "Matt",
+     "text": "Poor Greg."
+    },
+    {
+     "t": 409.98,
+     "who": "Chris",
+     "text": "\"Good point, Greg. Noted. Moving on.\" The guest says that's a real technique, separating yourself from your thoughts. You don't have to believe everything you think."
+    },
+    {
+     "t": 421.06,
+     "who": "Matt",
+     "text": "Alright, which one are you?"
+    },
+    {
+     "t": 423.0,
+     "who": "Chris",
+     "text": "Protector. I can think of nine reasons not to do almost anything."
+    },
+    {
+     "t": 428.11,
+     "who": "Matt",
+     "text": "I'm a ringmaster on weekdays and a neglector on holidays. Mine's named Darlene."
+    },
+    {
+     "t": 435.13,
+     "who": "Chris",
+     "text": "Of course she is."
+    },
+    {
+     "t": 436.37,
+     "who": "Matt",
+     "text": "But here's what I like. If you know it's Darlene, you can argue with her. You can't argue with a feelin' you think is just the truth."
+    },
+    {
+     "t": 444.21,
+     "who": "Chris",
+     "text": "And it helps with other people. The man barking at you may have a ringmaster barking at him."
+    },
+    {
+     "t": 450.48,
+     "who": "Matt",
+     "text": "Well now. That takes some of the heat out of it."
+    },
+    {
+     "t": 453.64,
+     "who": "Chris",
+     "text": "One more from Fisher, and this is the courtroom bit. He prepares witnesses, and he tells a story about a company president with a yacht in view of his office."
+    },
+    {
+     "t": 464.97,
+     "who": "Matt",
+     "text": "Oh, I like him already. I don't."
+    },
+    {
+     "t": 468.32,
+     "who": "Chris",
+     "text": "Very sure of himself. Didn't think he needed to prepare. Fisher plays the other side's lawyer for practice, gets short and sharp, and the man falls apart almost at once."
+    },
+    {
+     "t": 480.1,
+     "who": "Matt",
+     "text": "Couldn't get his words out. On the practice day."
+    },
+    {
+     "t": 483.83,
+     "who": "Chris",
+     "text": "His point is that nobody is as steady as they look until they've met the pressure. And he gives three rules. The first is that your first word is your breath."
+    },
+    {
+     "t": 496.2,
+     "who": "Matt",
+     "text": "Meanin' what, exactly?"
+    },
+    {
+     "t": 498.4,
+     "who": "Chris",
+     "text": "Where you'd normally put your first word, put a breath. In through the nose, a little second sip at the top, long slow breath out."
+    },
+    {
+     "t": 508.14,
+     "who": "Matt",
+     "text": "And while you're doin' that, the other fella's just sittin' there."
+    },
+    {
+     "t": 512.21,
+     "who": "Chris",
+     "text": "Yes, and it's fine. He says nobody can ask you questions faster than you can answer them. You set the pace."
+    },
+    {
+     "t": 519.89,
+     "who": "Matt",
+     "text": "I never thought of that. I been lettin' every mad person set my speed."
+    },
+    {
+     "t": 524.99,
+     "who": "Chris",
+     "text": "Second rule. Only answer the question that's asked. Hence the clock."
+    },
+    {
+     "t": 530.47,
+     "who": "Matt",
+     "text": "Alright, alright."
+    },
+    {
+     "t": 532.34,
+     "who": "Chris",
+     "text": "People think that if they say more, they'll be believed more. He says it's the reverse. Say too much and you sound as if you don't know."
+    },
+    {
+     "t": 541.26,
+     "who": "Matt",
+     "text": "And then you lie awake wonderin' why you told that man about your cousin."
+    },
+    {
+     "t": 545.21,
+     "who": "Chris",
+     "text": "He calls it a sort of hangover. What did I just say, why did I say all that."
+    },
+    {
+     "t": 550.16,
+     "who": "Matt",
+     "text": "I've had a few of those, stone sober."
+    },
+    {
+     "t": 552.42,
+     "who": "Chris",
+     "text": "He also says people hear a plain question as an attack. \"You didn't check the file, did you?\" And instead of no, or yes, out comes \"Well, you try doing my job.\""
+    },
+    {
+     "t": 563.63,
+     "who": "Matt",
+     "text": "Because now it ain't about the file. It's about whether I'm any good."
+    },
+    {
+     "t": 568.24,
+     "who": "Chris",
+     "text": "Which is Dr Becky again, from our first episode. Keep what you did apart from who you are."
+    },
+    {
+     "t": 574.13,
+     "who": "Matt",
+     "text": "And the third rule?"
+    },
+    {
+     "t": 575.66,
+     "who": "Chris",
+     "text": "Short. The longer the explanation, the more places there are to poke. His image is, be a well rather than a waterfall."
+    },
+    {
+     "t": 584.0,
+     "who": "Matt",
+     "text": "Let 'em draw what they need out of you. I like a well."
+    },
+    {
+     "t": 587.55,
+     "who": "Chris",
+     "text": "And if you feel yourself going under, picture the end of the conversation. The handshake, walking out. It's temporary."
+    },
+    {
+     "t": 596.8,
+     "who": "Matt",
+     "text": "Now I gotta push back a little. Ain't a salesman supposed to talk?"
+    },
+    {
+     "t": 601.66,
+     "who": "Chris",
+     "text": "Is he? Someone asks what the warranty covers. What do they want?"
+    },
+    {
+     "t": 606.23,
+     "who": "Matt",
+     "text": "What it covers."
+    },
+    {
+     "t": 607.48,
+     "who": "Chris",
+     "text": "Not the history of the company."
+    },
+    {
+     "t": 609.43,
+     "who": "Matt",
+     "text": "No. Answer it, then hush. And if they want more, they'll come get it."
+    },
+    {
+     "t": 614.23,
+     "who": "Chris",
+     "text": "A courtroom is its own thing, of course. At a dinner table, a one-word answer is rude."
+    },
+    {
+     "t": 621.02,
+     "who": "Matt",
+     "text": "Right. Short when you're under fire, generous when you're among friends. Know which room you're in."
+    },
+    {
+     "t": 627.84,
+     "who": "Chris",
+     "text": "From a while back on The Diary Of A CEO. Joe Hudson, an executive coach, on why New Year's resolutions fail. Timely."
+    },
+    {
+     "t": 636.87,
+     "who": "Matt",
+     "text": "Very. I've already got three I ain't gonna keep."
+    },
+    {
+     "t": 640.43,
+     "who": "Chris",
+     "text": "What surprised me is how he describes his job. You'd think he's there to fix people. He says he sits across from them and trusts who they are."
+    },
+    {
+     "t": 650.93,
+     "who": "Matt",
+     "text": "And folks pay for that?"
+    },
+    {
+     "t": 653.09,
+     "who": "Chris",
+     "text": "Apparently the founder of OpenAI did. His argument is that being seen, rather than fixed, is what people are after."
+    },
+    {
+     "t": 661.91,
+     "who": "Matt",
+     "text": "That changes how you talk to a buddy with a problem. I come in with a toolbox every time."
+    },
+    {
+     "t": 666.55,
+     "who": "Chris",
+     "text": "And then he has an exercise. You take a goal and ask what's the need behind the want. Steven Bartlett volunteers. His goal is to save more money."
+    },
+    {
+     "t": 677.06,
+     "who": "Matt",
+     "text": "Sensible enough."
+    },
+    {
+     "t": 678.44,
+     "who": "Chris",
+     "text": "Why? He says he grew up in a house where money was the reason for the shouting, and there was a lot of shame in being broke."
+    },
+    {
+     "t": 687.19,
+     "who": "Matt",
+     "text": "Man. That's a lot underneath three words."
+    },
+    {
+     "t": 690.01,
+     "who": "Chris",
+     "text": "And he says when he first got paid, he'd spend it the same day. Bought an enormous television for a tiny room and then had to sell it to eat."
+    },
+    {
+     "t": 698.68,
+     "who": "Matt",
+     "text": "So it wasn't ever about math."
+    },
+    {
+     "t": 702.55,
+     "who": "Chris",
+     "text": "Two questions down, they reach the bottom of it. Validation. And under that, acceptance, connection."
+    },
+    {
+     "t": 710.49,
+     "who": "Matt",
+     "text": "He wanted to save money so he'd feel like he belonged."
+    },
+    {
+     "t": 714.54,
+     "who": "Chris",
+     "text": "And Hudson's point is that if you aim at the real thing, the other one often follows. Someone on a phone job who really connects with the person on the line probably does better anyway."
+    },
+    {
+     "t": 724.97,
+     "who": "Matt",
+     "text": "So go after the connection and the commission tags along."
+    },
+    {
+     "t": 728.94,
+     "who": "Chris",
+     "text": "Probably. No guarantees. Now here's how to use it on somebody else. When a person says what they want, ask what it'd do for them."
+    },
+    {
+     "t": 739.39,
+     "who": "Matt",
+     "text": "\"I need a bigger truck.\" \"What's it gonna let you do?\""
+    },
+    {
+     "t": 742.51,
+     "who": "Chris",
+     "text": "And then?"
+    },
+    {
+     "t": 743.51,
+     "who": "Matt",
+     "text": "\"Haul my daddy's boat.\" Now we're talkin' about his daddy, and that's a whole different sale. Or a whole different friendship."
+    },
+    {
+     "t": 750.93,
+     "who": "Chris",
+     "text": "Ask it gently, though. Five whys in a row and you're an interrogator."
+    },
+    {
+     "t": 755.57,
+     "who": "Matt",
+     "text": "Or a three-year-old."
+    },
+    {
+     "t": 757.35,
+     "who": "Chris",
+     "text": "Hudson also says the step one that helps most is to embrace a little intensity. Find the feeling you're avoiding and go towards it, in something small."
+    },
+    {
+     "t": 770.38,
+     "who": "Matt",
+     "text": "Like what, small?"
+    },
+    {
+     "t": 771.87,
+     "who": "Chris",
+     "text": "One uncomfortable thing today. His view is that what you resist emotionally, you tend to keep recreating."
+    },
+    {
+     "t": 780.26,
+     "who": "Matt",
+     "text": "So the guy who's scared of bein' told no never asks, so he never gets a yes, so he feels told no."
+    },
+    {
+     "t": 787.82,
+     "who": "Chris",
+     "text": "Exactly the sort of loop he means. And then there's fuel. They talk about anger and shame as dirty fuel."
+    },
+    {
+     "t": 796.68,
+     "who": "Matt",
+     "text": "Meanin' it runs, but it smokes."
+    },
+    {
+     "t": 799.55,
+     "who": "Chris",
+     "text": "It gets you going and it leaves a lot of by-products. Hudson says anger in its clean form is clarity and determination."
+    },
+    {
+     "t": 809.59,
+     "who": "Matt",
+     "text": "And Bartlett asks about the big famous angry fellas."
+    },
+    {
+     "t": 813.7,
+     "who": "Chris",
+     "text": "He does. And the answer is that some great entrepreneurs never needed it, and the ones who run on it often pay elsewhere in their life."
+    },
+    {
+     "t": 823.66,
+     "who": "Matt",
+     "text": "So you don't gotta be mad at yourself to get up early."
+    },
+    {
+     "t": 826.59,
+     "who": "Chris",
+     "text": "That's the claim. Try wanting it instead of owing it."
+    },
+    {
+     "t": 831.26,
+     "who": "Matt",
+     "text": "Well, I want breakfast real bad. I'm halfway there."
+    },
+    {
+     "t": 836.18,
+     "who": "Chris",
+     "text": "Stay with Hudson a moment, because there's a second tool in that conversation and it's made for talking to people. Four things to bring with you: vulnerability, impartiality, empathy and wonder."
+    },
+    {
+     "t": 849.81,
+     "who": "Matt",
+     "text": "That's a lot of syllables for a parking lot."
+    },
+    {
+     "t": 852.52,
+     "who": "Chris",
+     "text": "Take them one at a time. Vulnerability, he says, isn't weakness. It's doing the slightly scary thing. In the interview he simply announces that he's nervous."
+    },
+    {
+     "t": 863.75,
+     "who": "Matt",
+     "text": "On the biggest show goin'?"
+    },
+    {
+     "t": 865.56,
+     "who": "Chris",
+     "text": "Yes. And he tells Bartlett, you smiled when I said it, and we were more connected."
+    },
+    {
+     "t": 871.97,
+     "who": "Matt",
+     "text": "I've seen that. Fella says \"I'm new, bear with me,\" and everybody in the room leans in to help him."
+    },
+    {
+     "t": 878.14,
+     "who": "Chris",
+     "text": "Impartiality is the second. In his words, more or less, not trying to get anywhere. You aren't steering the other person to the answer you've already picked."
+    },
+    {
+     "t": 888.11,
+     "who": "Matt",
+     "text": "Oh, that one's hard when you get paid for a particular answer."
+    },
+    {
+     "t": 892.78,
+     "who": "Chris",
+     "text": "It is. But people feel the steering. Third, empathy, which here means being able to stay with someone's feeling without trying to fix it."
+    },
+    {
+     "t": 903.52,
+     "who": "Matt",
+     "text": "Like that story about his coworker."
+    },
+    {
+     "t": 905.71,
+     "who": "Chris",
+     "text": "Lovely story. He walks into the office frustrated. A colleague looks at him and says, good."
+    },
+    {
+     "t": 912.47,
+     "who": "Matt",
+     "text": "Good? I'd have thrown a stapler."
+    },
+    {
+     "t": 915.61,
+     "who": "Chris",
+     "text": "Then she explains. Every time you're frustrated, something's slowing us down and you're about to unlock it. What have you got?"
+    },
+    {
+     "t": 923.8,
+     "who": "Matt",
+     "text": "Huh. So she didn't try to calm him down. She got interested."
+    },
+    {
+     "t": 928.47,
+     "who": "Chris",
+     "text": "Which is the fourth one. Wonder. Being curious about a thing instead of trying to get rid of it. He says it's how he treats his own uncomfortable feelings. Where is it in my body, how does it move."
+    },
+    {
+     "t": 942.52,
+     "who": "Matt",
+     "text": "That's a strange thing to do in line at the bank."
+    },
+    {
+     "t": 945.25,
+     "who": "Chris",
+     "text": "A little. But try it on a person. Somebody's cross with you. You can want them gone, or you can wonder what they're on about."
+    },
+    {
+     "t": 953.23,
+     "who": "Matt",
+     "text": "And they can tell which one's on your face."
+    },
+    {
+     "t": 955.26,
+     "who": "Chris",
+     "text": "He makes exactly that point with two friends. The one you dread and the one you're thrilled to see. They behave differently because of how you're acting."
+    },
+    {
+     "t": 964.83,
+     "who": "Matt",
+     "text": "So the welcome makes the guest."
+    },
+    {
+     "t": 967.17,
+     "who": "Chris",
+     "text": "And there's a question he offers for almost any problem. If you were going to be more connected, what would the solution be?"
+    },
+    {
+     "t": 975.19,
+     "who": "Matt",
+     "text": "Connected to what?"
+    },
+    {
+     "t": 976.7,
+     "who": "Chris",
+     "text": "Whatever's stuck. The customer, the team, your own body, money. He says connection is at the root of a surprising number of problems."
+    },
+    {
+     "t": 986.37,
+     "who": "Matt",
+     "text": "I'd try it on a feud. \"If I was tryin' to be connected to my cousin instead of right about my cousin...\""
+    },
+    {
+     "t": 993.69,
+     "who": "Chris",
+     "text": "And?"
+    },
+    {
+     "t": 994.67,
+     "who": "Matt",
+     "text": "I'd call him. Dadgum it."
+    },
+    {
+     "t": 997.14,
+     "who": "Chris",
+     "text": "There's one more piece, about the harsh voice again. He says it's trying to protect you, so you'd say the worst thing before anyone else could. It's just very bad at the job."
+    },
+    {
+     "t": 1009.19,
+     "who": "Matt",
+     "text": "Darlene means well."
+    },
+    {
+     "t": 1010.9,
+     "who": "Chris",
+     "text": "And he says you don't beat it into being positive. With attention it gets quieter."
+    },
+    {
+     "t": 1017.49,
+     "who": "Matt",
+     "text": "I can work with quieter."
+    },
+    {
+     "t": 1019.69,
+     "who": "Chris",
+     "text": "Next, Acquired on The Home Depot. It starts with two men, Bernie Marcus and Arthur Blank, getting fired from a hardware chain."
+    },
+    {
+     "t": 1029.28,
+     "who": "Matt",
+     "text": "Bad day."
+    },
+    {
+     "t": 1030.89,
+     "who": "Chris",
+     "text": "A terrible one. Marcus was forty-eight, no savings, and frightened. And Ken Langone, an investor, tells him he's just been kicked with a golden horseshoe."
+    },
+    {
+     "t": 1042.98,
+     "who": "Matt",
+     "text": "I'm savin' that one. Next time somebody gets let go, that's what I'm sayin'."
+    },
+    {
+     "t": 1048.14,
+     "who": "Chris",
+     "text": "Perhaps wait a day. The thing is, Marcus had already been carrying around the idea of a much better store. Someone was going to build it and put his employer out of business."
+    },
+    {
+     "t": 1059.64,
+     "who": "Matt",
+     "text": "And now it might as well be him."
+    },
+    {
+     "t": 1062.29,
+     "who": "Chris",
+     "text": "In nineteen seventy-nine they open two in Atlanta. And the early ones, the hosts say, looked like a cheap department store full of lumber."
+    },
+    {
+     "t": 1071.81,
+     "who": "Matt",
+     "text": "Everybody's first try looks like that. Mine sure does."
+    },
+    {
+     "t": 1075.57,
+     "who": "Chris",
+     "text": "Then comes the part for us. Before them, if you wanted to retile your own bathroom, nobody at the hardware shop was going to teach you how."
+    },
+    {
+     "t": 1085.28,
+     "who": "Matt",
+     "text": "You walked in, good luck to you."
+    },
+    {
+     "t": 1087.64,
+     "who": "Chris",
+     "text": "So they hired people from the trades. Plumbers, electricians, carpenters. And the culture was, when a customer asks how to do something, stop what you're doing and show them."
+    },
+    {
+     "t": 1099.2,
+     "who": "Matt",
+     "text": "Stop and show 'em. Not \"aisle twelve, partner.\""
+    },
+    {
+     "t": 1102.71,
+     "who": "Chris",
+     "text": "The hosts argue it's exactly what the copycats missed. Anyone can stack things high. It's much harder to copy a person who knows how and wants to tell you."
+    },
+    {
+     "t": 1113.25,
+     "who": "Matt",
+     "text": "And the tradesman gets somethin' out of it too."
+    },
+    {
+     "t": 1115.56,
+     "who": "Chris",
+     "text": "Steady pay instead of lumpy work, less driving, and a job your body can keep doing."
+    },
+    {
+     "t": 1121.72,
+     "who": "Matt",
+     "text": "So they weren't just hirin' salesmen. They were hirin' teachers who happened to be near a register."
+    },
+    {
+     "t": 1127.82,
+     "who": "Chris",
+     "text": "Which I'd argue is the best kind of selling. If I teach you something, you trust me."
+    },
+    {
+     "t": 1133.58,
+     "who": "Matt",
+     "text": "But what if you're new and you don't know nothin' yet?"
+    },
+    {
+     "t": 1136.47,
+     "who": "Chris",
+     "text": "Then learn one thing properly each day. By spring you've got a hundred."
+    },
+    {
+     "t": 1141.82,
+     "who": "Matt",
+     "text": "And when you don't know it, you say so, and go get somebody who does."
+    },
+    {
+     "t": 1146.61,
+     "who": "Chris",
+     "text": "There's also the inverted pyramid. Picture the company upside down. Customers across the top, the staff who serve them just underneath, and the chief executive down at the point."
+    },
+    {
+     "t": 1158.78,
+     "who": "Matt",
+     "text": "The boss on the bottom."
+    },
+    {
+     "t": 1160.68,
+     "who": "Chris",
+     "text": "Holding everyone else up. The people who can change a customer's day are the ones on the floor, so everyone else's job is to help them."
+    },
+    {
+     "t": 1169.56,
+     "who": "Matt",
+     "text": "Now that works in a family. Works on a crew. Who am I holdin' up today?"
+    },
+    {
+     "t": 1174.07,
+     "who": "Chris",
+     "text": "The hosts mention head office people stepping out of meetings to take a customer's call from the floor."
+    },
+    {
+     "t": 1180.85,
+     "who": "Matt",
+     "text": "'Cause how you treat that call tells everybody what you really care about."
+    },
+    {
+     "t": 1184.96,
+     "who": "Chris",
+     "text": "And the company lost its way later on and had to rebuild that culture, which tells you it isn't automatic."
+    },
+    {
+     "t": 1192.26,
+     "who": "Matt",
+     "text": "Kindness leaks. You gotta keep toppin' it off."
+    },
+    {
+     "t": 1195.88,
+     "who": "Chris",
+     "text": "Back to Andrew Ross Sorkin on ACQ2, from last year. We used the preparation bit already. This is the part about how people are treated when they turn up."
+    },
+    {
+     "t": 1206.63,
+     "who": "Matt",
+     "text": "Go on."
+    },
+    {
+     "t": 1207.64,
+     "who": "Chris",
+     "text": "The hosts had been guests on his morning show, and they were struck by it. A car, a welcome, a drink, everybody says hello."
+    },
+    {
+     "t": 1216.79,
+     "who": "Matt",
+     "text": "And they didn't have to do their own makeup."
+    },
+    {
+     "t": 1219.51,
+     "who": "Chris",
+     "text": "An important detail. His answer is that he wants people to have a good time, even when they disagree on air, and that's partly why they come back."
+    },
+    {
+     "t": 1230.22,
+     "who": "Matt",
+     "text": "A good time while arguin'. Now that's a skill."
+    },
+    {
+     "t": 1233.3,
+     "who": "Chris",
+     "text": "And then he says there is no filler. A famous executive or an analyst talking about one stock, every part of those three hours matters."
+    },
+    {
+     "t": 1243.25,
+     "who": "Matt",
+     "text": "No filler people. I like that a whole lot."
+    },
+    {
+     "t": 1246.49,
+     "who": "Chris",
+     "text": "It's the quickest thing to spot in someone's manner. Whether you're the main event or the gap before it."
+    },
+    {
+     "t": 1252.6,
+     "who": "Matt",
+     "text": "Folks can feel it when you're lookin' over their shoulder for somebody better."
+    },
+    {
+     "t": 1256.38,
+     "who": "Chris",
+     "text": "So, practically. Offer the drink. Use the name. Look at them when they talk."
+    },
+    {
+     "t": 1262.46,
+     "who": "Matt",
+     "text": "Walk 'em to the door. My people walk you to your car and then talk another twenty minutes."
+    },
+    {
+     "t": 1267.83,
+     "who": "Chris",
+     "text": "That may be going too far."
+    },
+    {
+     "t": 1269.51,
+     "who": "Matt",
+     "text": "It's goin' exactly far enough."
+    },
+    {
+     "t": 1271.7,
+     "who": "Chris",
+     "text": "The other thing was about notes. The hosts say that for a big interview, they try to absorb everything beforehand, so it isn't about the page any more."
+    },
+    {
+     "t": 1282.16,
+     "who": "Matt",
+     "text": "So they can look at the man instead of the paper."
+    },
+    {
+     "t": 1285.71,
+     "who": "Chris",
+     "text": "That's it. Prepare hard so that in the room you can just listen."
+    },
+    {
+     "t": 1290.29,
+     "who": "Matt",
+     "text": "Know your product cold, so your eyes are free."
+    },
+    {
+     "t": 1293.97,
+     "who": "Chris",
+     "text": "And your ears."
+    },
+    {
+     "t": 1295.25,
+     "who": "Matt",
+     "text": "Good thing I brought mine."
+    },
+    {
+     "t": 1297.4,
+     "who": "Chris",
+     "text": "A few things from Dr Becky that we didn't have room for this morning. She was talking about parents and children, and one line has a much wider reach."
+    },
+    {
+     "t": 1309.5,
+     "who": "Matt",
+     "text": "Let's hear it."
+    },
+    {
+     "t": 1310.75,
+     "who": "Chris",
+     "text": "The years your children have to be in a relationship with you are few. The years they get to choose are many."
+    },
+    {
+     "t": 1319.37,
+     "who": "Matt",
+     "text": "Well. That's one to sit on."
+    },
+    {
+     "t": 1322.58,
+     "who": "Chris",
+     "text": "And it's true of nearly everyone. Very few people are stuck with you for good. Friends, customers, people you work with, they're mostly choosing."
+    },
+    {
+     "t": 1332.75,
+     "who": "Matt",
+     "text": "So you can win the afternoon and lose the next ten years."
+    },
+    {
+     "t": 1336.39,
+     "who": "Chris",
+     "text": "That's it. She also says two things can be true at once. Somebody did the best they could with what they had, and it still wasn't what you needed."
+    },
+    {
+     "t": 1346.19,
+     "who": "Matt",
+     "text": "I like that. You ain't gotta pick between blamin' your folks and pretendin' it was all perfect."
+    },
+    {
+     "t": 1351.94,
+     "who": "Chris",
+     "text": "She adds that she doesn't manage her own advice all of the time, and doesn't feel guilty about it."
+    },
+    {
+     "t": 1357.57,
+     "who": "Matt",
+     "text": "A expert admittin' it. Now I'll listen to her."
+    },
+    {
+     "t": 1360.56,
+     "who": "Chris",
+     "text": "Her other point is that parenting is inconvenient, and that's allowed. A bad night doesn't mean you've failed."
+    },
+    {
+     "t": 1368.41,
+     "who": "Matt",
+     "text": "Same with people. Somebody's gonna call at the worst time. That don't make you a bad friend for groanin', long as you're decent when you pick up."
+    },
+    {
+     "t": 1376.87,
+     "who": "Chris",
+     "text": "And then there's the tantrum in the shop. She suggests that if you're sure everyone's judging you, that habit probably started long before you had a child. Using other people's opinions to work out what you're worth."
+    },
+    {
+     "t": 1391.33,
+     "who": "Matt",
+     "text": "There's that needle again. The rejection meter from this mornin'."
+    },
+    {
+     "t": 1395.61,
+     "who": "Chris",
+     "text": "The very same. And when you're busy managing the audience, you've stopped paying attention to the person in front of you."
+    },
+    {
+     "t": 1403.8,
+     "who": "Matt",
+     "text": "So forget the folks in aisle five. Look at the one who's upset."
+    },
+    {
+     "t": 1407.81,
+     "who": "Chris",
+     "text": "One caveat from me. Choosing the long game isn't the same as keeping everyone happy. She's firm that chasing someone's happiness every minute backfires."
+    },
+    {
+     "t": 1419.0,
+     "who": "Matt",
+     "text": "Hold the line, stay warm. That's harder than either one by itself."
+    },
+    {
+     "t": 1424.7,
+     "who": "Chris",
+     "text": "Right, let's use all of this. A little scene. You're on a lot, and a man walks up who already looks fed up."
+    },
+    {
+     "t": 1432.12,
+     "who": "Matt",
+     "text": "I'll be the man. I've been him. \"Look, I ain't buyin' nothin' today. Last place wasted my whole Saturday.\""
+    },
+    {
+     "t": 1438.76,
+     "who": "Chris",
+     "text": "Good afternoon. That sounds like a long Saturday. What happened?"
+    },
+    {
+     "t": 1442.94,
+     "who": "Matt",
+     "text": "\"They wouldn't give me a straight price. Kept runnin' off to talk to some manager.\""
+    },
+    {
+     "t": 1448.02,
+     "who": "Chris",
+     "text": "So you never got a number you could trust."
+    },
+    {
+     "t": 1450.92,
+     "who": "Matt",
+     "text": "\"That's right.\" Alright, I'm steppin' out of it. What did you just do?"
+    },
+    {
+     "t": 1455.51,
+     "who": "Chris",
+     "text": "I didn't defend the other place or mine. I said it back to him."
+    },
+    {
+     "t": 1459.81,
+     "who": "Matt",
+     "text": "And you asked before you pitched. Back in it. \"You're all the same anyway.\""
+    },
+    {
+     "t": 1466.31,
+     "who": "Chris",
+     "text": "I can see why it feels that way. What are you driving at the moment?"
+    },
+    {
+     "t": 1470.76,
+     "who": "Matt",
+     "text": "\"Old truck. Two hundred thousand miles on her.\""
+    },
+    {
+     "t": 1474.19,
+     "who": "Chris",
+     "text": "That's a lot of loyalty. What would a different one let you do?"
+    },
+    {
+     "t": 1478.95,
+     "who": "Matt",
+     "text": "\"Well... I'd like to pull a camper. My wife's been wantin' to go see the mountains.\""
+    },
+    {
+     "t": 1483.81,
+     "who": "Chris",
+     "text": "There it is."
+    },
+    {
+     "t": 1485.19,
+     "who": "Matt",
+     "text": "Now hold on. Did you hear that? We went from \"I ain't buyin'\" to the mountains."
+    },
+    {
+     "t": 1491.35,
+     "who": "Chris",
+     "text": "Because of the need behind the want. He isn't shopping for a truck. He's shopping for a trip."
+    },
+    {
+     "t": 1498.65,
+     "who": "Matt",
+     "text": "And if you'd opened with horsepower, he'd be gone. Alright, hit me with a hard one. \"What's this gonna cost me a month?\""
+    },
+    {
+     "t": 1505.84,
+     "who": "Chris",
+     "text": "I don't know yet. It depends on a couple of things, and I'd rather give you one real number than three guesses."
+    },
+    {
+     "t": 1513.35,
+     "who": "Matt",
+     "text": "\"You dodgin' me?\""
+    },
+    {
+     "t": 1514.85,
+     "who": "Chris",
+     "text": "No. Give me two questions and I'll get it."
+    },
+    {
+     "t": 1517.86,
+     "who": "Matt",
+     "text": "See, that was short. Breath, answered what was asked, voice went down at the end."
+    },
+    {
+     "t": 1524.82,
+     "who": "Chris",
+     "text": "And I didn't invent a figure. If I'd guessed low to keep him there, that's the last thing he'd believe from me."
+    },
+    {
+     "t": 1530.96,
+     "who": "Matt",
+     "text": "Johnston and the ark, from this mornin'. Don't claim what you don't know."
+    },
+    {
+     "t": 1535.46,
+     "who": "Chris",
+     "text": "Now swap. I'm the unhappy one. \"You said you'd ring me Friday and you didn't.\""
+    },
+    {
+     "t": 1542.29,
+     "who": "Matt",
+     "text": "\"You're right, I didn't. I'm sorry. Here's where it stands.\""
+    },
+    {
+     "t": 1546.49,
+     "who": "Chris",
+     "text": "Oh, that's good. No story about your Friday?"
+    },
+    {
+     "t": 1549.85,
+     "who": "Matt",
+     "text": "I had a real good one, too. Flat tire, dead phone, a goose."
+    },
+    {
+     "t": 1555.89,
+     "who": "Chris",
+     "text": "And you left it out."
+    },
+    {
+     "t": 1557.21,
+     "who": "Matt",
+     "text": "Subtraction, brother. The goose stays home."
+    },
+    {
+     "t": 1559.99,
+     "who": "Chris",
+     "text": "Last one. He says, \"I want to think about it.\""
+    },
+    {
+     "t": 1563.83,
+     "who": "Matt",
+     "text": "Old me says, \"What's there to think about?\" New me says, \"Sure. What's the part you're chewin' on?\""
+    },
+    {
+     "t": 1570.11,
+     "who": "Chris",
+     "text": "And then?"
+    },
+    {
+     "t": 1571.02,
+     "who": "Matt",
+     "text": "Then I hush. Longer than is comfortable."
+    },
+    {
+     "t": 1573.58,
+     "who": "Chris",
+     "text": "And if he still wants to leave?"
+    },
+    {
+     "t": 1576.14,
+     "who": "Matt",
+     "text": "Then I walk him to the door and use his name. He's choosin'. I want him to choose to come back."
+    },
+    {
+     "t": 1582.98,
+     "who": "Chris",
+     "text": "That's a be-back."
+    },
+    {
+     "t": 1584.53,
+     "who": "Matt",
+     "text": "That's a be-back with manners."
+    },
+    {
+     "t": 1586.67,
+     "who": "Chris",
+     "text": "Do this out loud, by the way. In the car, to nobody. The words come out quite differently from how you hear them in your head."
+    },
+    {
+     "t": 1594.67,
+     "who": "Matt",
+     "text": "And folks at the red light will think you're real popular."
+    },
+    {
+     "t": 1598.01,
+     "who": "Chris",
+     "text": "Let's pull it together. Finish your sentences downward, and take out the ice."
+    },
+    {
+     "t": 1604.44,
+     "who": "Matt",
+     "text": "Name your critic. Thank it. Carry on."
+    },
+    {
+     "t": 1608.18,
+     "who": "Chris",
+     "text": "Under pressure, breathe first, answer what was asked, keep it short."
+    },
+    {
+     "t": 1613.36,
+     "who": "Matt",
+     "text": "Ask what the thing they want would do for 'em."
+    },
+    {
+     "t": 1616.03,
+     "who": "Chris",
+     "text": "Teach somebody something, with no charge attached."
+    },
+    {
+     "t": 1619.79,
+     "who": "Matt",
+     "text": "And nobody's filler."
+    },
+    {
+     "t": 1621.37,
+     "who": "Chris",
+     "text": "If you only take one, make it the breath. The next time somebody asks you a sharp question, breathe before the first word."
+    },
+    {
+     "t": 1629.93,
+     "who": "Matt",
+     "text": "It'll feel like a year."
+    },
+    {
+     "t": 1631.69,
+     "who": "Chris",
+     "text": "It's about two seconds."
+    },
+    {
+     "t": 1634.11,
+     "who": "Matt",
+     "text": "Two real long ones. Alright, that's The Drive. Every chapter's got its link if you want to hear it from the horse."
+    },
+    {
+     "t": 1642.21,
+     "who": "Chris",
+     "text": "From the source."
+    },
+    {
+     "t": 1643.44,
+     "who": "Matt",
+     "text": "From the horse. Go on, now."
+    }
+   ]
+  },
   {
    "id": "drive-2026-12-28-e871e8dd",
    "date": "2026-12-28",
