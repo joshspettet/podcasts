@@ -233,6 +233,9 @@ nav .on { color: var(--accent); }
 .srclink strong, .srclink small { display: block; }
 .srclink small { color: var(--muted); font-size: 12px; }
 .return-digest { align-self: flex-start; margin: 6px 0; }
+
+/* iOS Home Screen app: with a translucent status bar the viewport starts one status bar short, leaving a band under the page. A page at least screen-tall gets the full viewport. */
+@media (display-mode: standalone), (display-mode: fullscreen) { html { min-height: min(100lvh, calc(100% + env(safe-area-inset-top))); } }
 </style>
 </head>
 <body>
