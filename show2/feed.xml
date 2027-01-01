@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel><title>The Drive</title><link>https://joshspettet.github.io/podcasts/</link><language>en-us</language>
 <description>Chris and Matt on the best ideas from the shows in the library. Chris and Matt are fictional hosts with synthetic voices, not affiliated with or endorsed by any real person.</description><itunes:block>Yes</itunes:block>
+<item><title>See it, then do it</title><description>Starting the year with the people closest to you: what the dishes are really about, owning your part with a wary customer, how a poor speaker became a great one, and why insight alone changes nothing.</description><guid isPermaLink="false">drive-2027-01-01-b288afb4</guid>
+<pubDate>Fri, 01 Jan 2027 11:00:00 +0000</pubDate>
+<enclosure url="https://joshspettet.github.io/podcasts/show2/ep-02.mp3?d=2027-01-01&amp;v=b288afb4" length="14171235" type="audio/mpeg"/><itunes:duration>2024</itunes:duration></item>
 <item><title>Start with "help me"</title><description>Ending the year easier to talk to: a better way through a jab, what to say to someone who bristles, a salesman who knew every doorman, and the Sunday meeting that calms a house.</description><guid isPermaLink="false">drive-2026-12-31-e8a94d99</guid>
 <pubDate>Thu, 31 Dec 2026 11:00:00 +0000</pubDate>
 <enclosure url="https://joshspettet.github.io/podcasts/show2/ep-01.mp3?d=2026-12-31&amp;v=e8a94d99" length="12876293" type="audio/mpeg"/><itunes:duration>1839</itunes:duration></item>
