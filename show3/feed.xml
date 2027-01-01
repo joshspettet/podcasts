@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel><title>Footnotes</title><link>https://joshspettet.github.io/podcasts/</link><language>en-us</language>
 <description>Chris and Matt take one question at a time. Chris and Matt are fictional hosts with synthetic voices, not affiliated with or endorsed by any real person.</description><itunes:block>Yes</itunes:block>
+<item><title>After you read How to Win Friends and Influence People</title><description>All thirty principles boiled down to what to keep, where to push back, the hard cases the book skips, and a four week plan so it sticks. Part two of two.</description><guid isPermaLink="false">question-2027-01-01-78239d01</guid>
+<pubDate>Fri, 01 Jan 2027 11:00:00 +0000</pubDate>
+<enclosure url="https://joshspettet.github.io/podcasts/show3/q-2027-01-01b.mp3?d=2027-01-01&amp;v=78239d01" length="10335327" type="audio/mpeg"/><itunes:duration>1476</itunes:duration></item>
 <item><title>Before you read How to Win Friends and Influence People</title><description>Who Dale Carnegie was, how the book came to be, what to watch for in each of its four parts, the case against it, and how to read it so it changes something. Part one of two.</description><guid isPermaLink="false">question-2027-01-01-b8f4de44</guid>
 <pubDate>Fri, 01 Jan 2027 11:00:00 +0000</pubDate>
 <enclosure url="https://joshspettet.github.io/podcasts/show3/q-2027-01-01.mp3?d=2027-01-01&amp;v=b8f4de44" length="10458304" type="audio/mpeg"/><itunes:duration>1494</itunes:duration></item>
