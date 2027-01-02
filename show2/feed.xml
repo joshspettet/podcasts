@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel><title>The Drive</title><link>https://joshspettet.github.io/podcasts/</link><language>en-us</language>
 <description>Chris and Matt on the best ideas from the shows in the library. Chris and Matt are fictional hosts with synthetic voices, not affiliated with or endorsed by any real person.</description><itunes:block>Yes</itunes:block>
+<item><title>Keep the light on</title><description>Questions that are really arguments, reaching back to someone who has gone quiet, showing up for a friend who is grieving, noticing small wins, parenting a season ahead, and what a very long swim teaches about purpose.</description><guid isPermaLink="false">drive-2027-01-02-e1e26245</guid>
+<pubDate>Sat, 02 Jan 2027 11:00:00 +0000</pubDate>
+<enclosure url="https://joshspettet.github.io/podcasts/show2/ep-03.mp3?d=2027-01-02&amp;v=e1e26245" length="14474306" type="audio/mpeg"/><itunes:duration>2068</itunes:duration></item>
 <item><title>See it, then do it</title><description>Starting the year with the people closest to you: what the dishes are really about, owning your part with a wary customer, how a poor speaker became a great one, and why insight alone changes nothing.</description><guid isPermaLink="false">drive-2027-01-01-b288afb4</guid>
 <pubDate>Fri, 01 Jan 2027 11:00:00 +0000</pubDate>
 <enclosure url="https://joshspettet.github.io/podcasts/show2/ep-02.mp3?d=2027-01-01&amp;v=b288afb4" length="14171235" type="audio/mpeg"/><itunes:duration>2024</itunes:duration></item>
