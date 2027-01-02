@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel><title>The Morning Signal</title><link>https://joshspettet.github.io/podcasts/</link><language>en-us</language>
 <description>Chris and Matt on the best ideas from the morning reading. Chris and Matt are fictional hosts with synthetic voices, not affiliated with or endorsed by any real person.</description><itunes:block>Yes</itunes:block>
+<item><title>Take inventory before you add anything</title><description>Checking your gauges for the new year, letting a dead friendship be what it is, subtracting instead of adding, and why a new year is a bonus.</description><guid isPermaLink="false">ms-2027-01-02-6b71eacf</guid>
+<pubDate>Sat, 02 Jan 2027 11:00:00 +0000</pubDate>
+<enclosure url="https://joshspettet.github.io/podcasts/show/ep-03.mp3?d=2027-01-02&amp;v=6b71eacf" length="5146631" type="audio/mpeg"/><itunes:duration>735</itunes:duration></item>
 <item><title>One good decision (and please don't lock in)</title><description>How to make 2027 miserable on purpose, Seneca's nightly review, how George Washington taught himself, and a New Year's Day roast.</description><guid isPermaLink="false">ms-2027-01-01-e624dd8e</guid>
 <pubDate>Fri, 01 Jan 2027 11:00:00 +0000</pubDate>
 <enclosure url="https://joshspettet.github.io/podcasts/show/ep-02.mp3?d=2027-01-01&amp;v=e624dd8e" length="5065661" type="audio/mpeg"/><itunes:duration>724</itunes:duration></item>
